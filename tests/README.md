@@ -48,7 +48,7 @@ Two things showed up in every full run and weren't planted. It noticed that till
 - **Other assistants.** Only Claude so far. The instructions are plain text and ask for nothing Claude-specific, but nobody has run them in ChatGPT, Copilot, Gemini or Codex and written down what happened.
 - **PowerPoint itself.** The fixed decks were opened and checked in LibreOffice.
 - **Big decks.** Nothing over 14 slides.
-- **The installs.** The plugin files follow the standard layout and parse. Nobody has yet installed from this repo on a clean machine.
+- **The installs.** The Claude Code plugin was added and installed from this repo with the two commands in the readme, on Linux, on the 1st of January 2027. It has not been run on a deck through the plugin, and nobody has yet uploaded the zip to the Claude app.
 - **Repeat runs.** The runs above differ slightly from each other. "Staff feedback" was marked So what? in one and Keep in another, and both are defensible. There is no measure yet of how much answers move between runs.
 
 If you run it on any of these, [open an issue](https://github.com/reynolds-uk/so-what/issues/new) and say what happened. It goes in the table.
