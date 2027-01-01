@@ -4,7 +4,7 @@ Thank you for looking. The most useful thing you can do is run it on a real deck
 
 ## Tell me how it went
 
-[Open an issue](https://github.com/reynolds-uk/so-what/issues/new). Say which assistant you used, what kind of deck it was, and what it got right or wrong. A sentence each is plenty. Nothing confidential, please: describe the slide, don't paste it.
+[Open an issue](https://github.com/reynolds-uk/so-what/issues/new?template=i-ran-it.md). Say which assistant you used, what kind of deck it was, and what it got right or wrong. A sentence each is plenty. Nothing confidential, please: describe the slide, don't paste it.
 
 The reports I most want:
 

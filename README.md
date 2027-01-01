@@ -154,4 +154,6 @@ For a paper or a report, press **Cite this repository** at the top of this page 
 
 The script in [skills/so-what/scripts](skills/so-what/scripts) is [Apache 2.0](skills/so-what/scripts/LICENSE), which suits code better.
 
-If you use it on something real, I'd like to hear how it went. [CONTRIBUTING.md](CONTRIBUTING.md) says how to help.
+If you use it on something real, I'd like to hear how it went. [CONTRIBUTING.md](CONTRIBUTING.md) says how to help, and [these are good places to start](https://github.com/reynolds-uk/so-what/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
+
+To hear when a new version is out, press **Watch** at the top of this page on GitHub, then **Custom**, then **Releases**.
