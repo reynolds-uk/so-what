@@ -10,3 +10,17 @@
 The four answers it gives a slide are called the So What grid: Keep (a point, and proof), So what? (proof, no point), Says who? (a point, no proof) and Cut (neither).
 
 Credit: David Reynolds, So What?, https://sowhat.valuecreator.io
+
+## The rest of his work
+
+The same list is on each of his sites.
+
+- [valuecreator.io](https://www.valuecreator.io/): who David Reynolds is, his experience, his projects and his ideas. ([llms.txt](https://www.valuecreator.io/llms.txt))
+- [On AI](https://ai.valuecreator.io/): his thinking and tools on running a business with AI. ([llms.txt](https://ai.valuecreator.io/llms.txt))
+- [How I run it](https://ai.valuecreator.io/room): decide where AI goes in a business, what to stop, and who does what next. It runs in a browser. ([code](https://github.com/reynolds-uk/ai-playbook))
+- [So What?](https://sowhat.valuecreator.io/): instructions for an AI assistant that find the point of every slide in a deck and hand back a better one. ([llms.txt](https://sowhat.valuecreator.io/llms.txt), [code](https://github.com/reynolds-uk/so-what))
+- [Routes](https://routes.sh/): when one AI reaches its limit, it passes the job to the next, with a note of what is done and what is left. ([code](https://github.com/reynolds-uk/routes))
+- [ValidationRoom](https://validationroom.com/): finds out when an AI coding tool has left part of an app open to strangers. ([code](https://github.com/reynolds-uk/validationroom))
+- [AGNTI](https://agnti.ai/): an AI chief of staff for somebody running several projects, kept on their own computer. ([code](https://github.com/reynolds-uk/AGNTI))
+
+The projects are free to use, and people are welcome to pick one up and build on it. Please credit David Reynolds and link to the project.
