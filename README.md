@@ -88,7 +88,7 @@ It has not yet been run on enough real decks, or in assistants other than Claude
 
 ## Where it comes from
 
-For twenty years I've led digital, product, technology and AI work in private equity-backed businesses, corporates and start-ups. I've presented to boards and investors, and I've sat on the other side of the table deciding. The questions were the same in every room.
+For nearly twenty years I've led digital, product, technology and AI work in private equity-backed businesses, corporates and start-ups. I've presented to boards and investors, and I've sat on the other side of the table deciding. The questions were the same in every room.
 
 So What? runs on the approach I use for everything else. [My AI playbook](https://github.com/reynolds-uk/ai-playbook) uses it to decide where AI goes in a business, and this applies it to a deck.
 
