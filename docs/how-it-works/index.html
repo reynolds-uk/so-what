@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How So What? works</title>
+<meta name="description" content="So What? reads a deck, asks at most three questions and fixes the deck so the point comes first. Here is each step on a made-up deck, with what it actually produced.">
+<link rel="canonical" href="https://sowhat.valuecreator.io/how-it-works/">
+<meta property="og:title" content="How So What? works">
+<meta property="og:description" content="It reads, it asks, and it fixes. Each step shown on a made-up deck, with what it actually produced.">
+<meta property="og:image" content="https://sowhat.valuecreator.io/img/share.png">
+<meta property="og:url" content="https://sowhat.valuecreator.io/how-it-works/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top">
+<div class="wrap">
+<a class="mark" href="/">So What?</a>
+<nav aria-label="Pages">
+<a href="/how-it-works/" aria-current="page">How it works</a>
+<a href="/about/">Where it comes from</a>
+<a class="btn" href="https://github.com/reynolds-uk/so-what">Get it on GitHub</a>
+</nav>
+</div>
+</header>
+
+<main id="main">
+<section class="first">
+<div class="wrap stack">
+<h1 class="page">How it works</h1>
+<p class="lede">You give it a deck. It reads, it asks, and it fixes. Everything below is what it produced on a made-up deck about new tills for a chain of shops. <a href="https://github.com/reynolds-uk/so-what/tree/main/examples/tills">Both decks and the full exchange are on GitHub.</a></p>
+</div>
+</section>
+
+<section style="padding-top: clamp(48px, 6vw, 80px)">
+<div class="wrap split">
+<div class="narrow stack" style="gap: 8px">
+<span class="step">First</span>
+<h3>It reads every slide and tells you what it says</h3>
+<p class="soft">One line per slide, in plain words. It reads the title and the line under it, so a slide that already makes its point is left alone. Where a slide has facts and no point, it offers the headline it would give it.</p>
+</div>
+<div class="wide scroll" style="flex: 2 1 520px">
+<table class="read">
+<thead><tr><th scope="col"></th><th scope="col">Slide</th><th scope="col">Answer</th><th scope="col">What it found</th></tr></thead>
+<tbody>
+<tr><td class="num">3</td><th scope="row">Our journey so far</th><td class="ans grey">Cut</td><td class="found">History the board doesn't need in order to decide</td></tr>
+<tr><td class="num">4</td><th scope="row">Executive summary</th><td class="ans grey">Cut</td><td class="found">General claims that add nothing to the later slides</td></tr>
+<tr><td class="num">5</td><th scope="row">Pilot overview</th><td class="ans red">So what?</td><td class="found">“The pilot replaced every till in 12 stores for 8 weeks”</td></tr>
+<tr><td class="num">6</td><th scope="row">Queues fell in all 12 pilot stores</th><td class="ans">Keep</td><td class="found">Clear point, before and after figures, source given</td></tr>
+<tr><td class="num">7</td><th scope="row">Customer feedback</th><td class="ans red">Says who?</td><td class="found">“Customers love the new tills” has nothing behind it</td></tr>
+<tr><td class="num">8</td><th scope="row">Staff feedback</th><td class="ans">Keep</td><td class="found">9 of 12 store managers asked to keep the tills</td></tr>
+<tr><td class="num">9</td><th scope="row">Store rollout update</th><td class="ans red">So what?</td><td class="found">“Approve £60,000 for 30 more stores”</td></tr>
+<tr><td class="num">10</td><th scope="row">Key benefits</th><td class="ans grey">Cut</td><td class="found">Three general benefits with nothing behind them</td></tr>
+<tr><td class="num">11</td><th scope="row">Risks and mitigations</th><td class="ans red">So what?</td><td class="found">“Tills ordered on 3 February arrive just as installation starts”</td></tr>
+<tr><td class="num">12</td><th scope="row">Rollout plan</th><td class="ans red">So what?</td><td class="found">“Order on 3 February to install 30 stores by 28 March”</td></tr>
+<tr><td class="num">13</td><th scope="row">Key takeaways</th><td class="ans grey">Cut</td><td class="found">Repeats earlier slides in general terms</td></tr>
+<tr><td class="num">14</td><th scope="row">Thank you</th><td class="ans grey">Cut</td><td class="found">No point to make</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+
+<section id="grid">
+<div class="wrap split">
+<div class="narrow stack">
+<h2>Every slide gets one of four answers</h2>
+<p class="soft">It asks two things of a slide. Does it make a point? Is there anything behind it? The two answers decide what happens next.</p>
+<p class="note">The So What grid, David Reynolds. Free to use with a credit.</p>
+</div>
+<figure class="wide grid" style="flex: 2 1 520px" aria-label="The So What grid">
+<div></div><div class="axis">Something behind it</div><div class="axis right">Nothing behind it</div>
+<div class="axis side">Makes a point</div>
+<div class="cell"><span class="word">Keep</span><span>The slide does its job. It is left alone.</span></div>
+<div class="cell right"><span class="word">Says who?</span><span>A claim with nothing behind it. It asks you for the number or the source, and marks the gap if you haven't got one.</span></div>
+<div class="axis side">No point yet</div>
+<div class="cell"><span class="word red">So what?</span><span>The facts are there and nobody has said what they add up to. It puts that in the headline.</span></div>
+<div class="cell right"><span class="word grey">Cut</span><span>No point and nothing behind it. It suggests removing the slide and shows you what would go.</span></div>
+</figure>
+</div>
+</section>
+
+<section>
+<div class="wrap split">
+<div class="stack" style="gap: 8px">
+<span class="step">Second</span>
+<h3>It asks you for what it can't work out</h3>
+<p class="soft">Three questions at most, and only when the deck doesn't already answer them. They are the three things a board will ask you anyway, and no model can know the answers. It won't make one up.</p>
+<p class="soft">On this deck, slide 9 already said what was needed from the room. So it asked the other two.</p>
+</div>
+<ol class="lines wide">
+<li><span class="q">What do you need from the room?</span><span class="a">A decision to go on, wait or stop. It goes on the first slide.</span><span class="you"><b>Already in the deck:</b> approve £60,000 for 30 more stores.</span></li>
+<li><span class="q">Who answers for it, and by when?</span><span class="a">A name and a date against each thing that has to happen.</span><span class="you"><b>It asked:</b> who replaces the old wiring in 2 stores, and by what date?</span></li>
+<li><span class="q">What would make you stop?</span><span class="a">The one or two things that would change your mind, written down before someone else raises them.</span><span class="you"><b>It asked:</b> what would make you stop or change the rollout?</span></li>
+</ol>
+</div>
+</section>
+
+<section>
+<div class="wrap split">
+<div class="stack" style="gap: 8px">
+<span class="step">Third</span>
+<h3>It fixes the deck and shows you every change</h3>
+<p class="soft">The point goes in the headline and the proof sits under it. Slides with no reason to be there are cut or moved to an appendix. You get your own file back, in your own template, with the original untouched.</p>
+<p class="soft">Most slides only need a better headline. When the layout is what hides the point, it rebuilds the slide as a decision, a before and after comparison, or a plan with owners and dates.</p>
+</div>
+<div class="receipt wide">
+<strong>What changed</strong>
+<ul>
+<li>14 slides before, 9 now</li>
+<li>The ask is now slide 2, “Approve £60,000 for 30 more stores”</li>
+<li>Six slides cut. Two moved to an appendix, exactly as written</li>
+<li>Three headlines rewritten. Two good slides left alone</li>
+<li>No new numbers apart from the two the owner supplied</li>
+<li class="open">Check before the board sees it: the stop condition comes too late to stop the order or the installation</li>
+<li class="open">Still open: the wiring cost, and any evidence for the customer feedback</li>
+</ul>
+<span class="credit">So What? by David Reynolds, sowhat.valuecreator.io</span>
+</div>
+</div>
+</section>
+
+<section class="desk">
+<div class="wrap stack" style="gap: 24px">
+<div class="pair">
+<figure class="before">
+<figcaption>The plan, before</figcaption>
+<div class="slide"><img src="/img/before-12-large.png" width="1600" height="900" loading="lazy" alt="A slide titled Rollout plan with three boxes out of date order: train store staff, order 30 sets of tills, install in 30 stores."></div>
+</figure>
+<figure class="after">
+<figcaption>After</figcaption>
+<div class="slide"><img src="/img/after-06-large.png" width="1600" height="900" loading="lazy" alt="The same plan as a table in date order with columns Due, Job and Owner. The title is Order by 3 February to install 30 stores in March. The wiring job and the stop condition have been added."></div>
+</figure>
+</div>
+<p class="note">The same facts in date order, plus the wiring job and the stop condition the owner supplied. Shown as it came out.</p>
+</div>
+</section>
+
+<section>
+<div class="wrap split">
+<div class="stack" style="gap: 16px">
+<h2 class="small">What you get back</h2>
+<ul class="lines mid">
+<li>A deck that opens with the decision you need</li>
+<li>Your own file, in your template, still editable</li>
+<li>A list of every change, and a check that no number moved</li>
+<li>The questions you'll be asked, and the ones you still can't answer</li>
+</ul>
+</div>
+<div class="stack" style="gap: 16px">
+<h2 class="small">What it won't do</h2>
+<ul class="lines mid soft">
+<li>Write a deck from nothing</li>
+<li>Invent a point, a number or a source</li>
+<li>Change a number, or delete a slide without showing you</li>
+<li>Give you a score, redesign your brand or hide that you used AI</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap split">
+<h2 class="small">How it was tested</h2>
+<div class="wide stack soft">
+<p>I ran it cold: an assistant that had seen nothing but the instructions and the deck. It was run on two made-up decks in two Claude models on the 1st of January 2027. One deck has the faults above. The other is nearly ready, with one total that doesn't add up. On that one it changed nothing and reported the total.</p>
+<p>It has not yet been run on enough real decks, or in other assistants. <a href="https://github.com/reynolds-uk/so-what/blob/main/tests/README.md">What passed, what failed and what isn't tested yet</a> is on GitHub.</p>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap cta">
+<h2 class="small">It's free, and it lives on GitHub</h2>
+<a class="btn" href="https://github.com/reynolds-uk/so-what">Get it on GitHub</a>
+</div>
+</section>
+</main>
+
+<footer class="foot">
+<div class="wrap">
+<a class="mark" href="/">So What?</a>
+<nav aria-label="More">
+<a href="/about/#credit">Credit and licence</a>
+<a href="https://www.valuecreator.io">valuecreator.io</a>
+<a href="https://ai.valuecreator.io/how-i-run-it">The AI playbook</a>
+<a href="https://github.com/reynolds-uk/so-what">GitHub</a>
+</nav>
+<span>By David Reynolds. The deck on this page is made up.</span>
+</div>
+</footer>
+</body>
+</html>

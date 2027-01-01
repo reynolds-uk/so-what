@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use or adapt So What?, please credit it like this."
+title: "So What?: instructions that find the point of every slide in a deck and fix the deck around it"
+type: software
+authors:
+  - given-names: David
+    family-names: Reynolds
+    website: https://www.valuecreator.io
+version: 1.0.0
+date-released: 2027-01-01
+repository-code: https://github.com/reynolds-uk/so-what
+url: https://sowhat.valuecreator.io
+license: CC-BY-4.0
+abstract: >-
+  Plain instructions for an AI assistant. It reads a deck the way a board
+  would, gives every slide one of four answers (Keep, So what?, Says who?,
+  Cut), asks at most three questions, and fixes the deck so the point comes
+  first, without inventing anything or changing a number. Includes the So What
+  grid. The script in skills/so-what/scripts is licensed under Apache 2.0.
+keywords:
+  - presentations
+  - board papers
+  - decision making
+  - product management
+  - AI assistants
+  - agent skills

@@ -1,0 +1,13 @@
+{
+  "name": "so-what",
+  "description": "So What? by David Reynolds: finds the point of every slide in a deck and fixes the deck around it.",
+  "owner": { "name": "David Reynolds" },
+  "plugins": [
+    {
+      "name": "so-what",
+      "source": "./",
+      "description": "Reads a deck the way a board would, gives every slide one of four answers, asks at most three questions and fixes the deck so the point comes first.",
+      "version": "1.0.0"
+    }
+  ]
+}
