@@ -1,9 +1,9 @@
 # So What?
 
-> Plain instructions for an AI assistant, by David Reynolds. Given a deck, it finds the point of every slide, asks at most three questions, and fixes the deck so the point comes first. It invents nothing and changes no number. Free under CC BY 4.0.
+> Plain instructions for an AI assistant, by David Reynolds. Given a deck, it finds the point of every slide, asks at most three questions, and hands back a better deck: the point first, vague lines replaced by the facts they pointed at, slides merged, split and put in order. It can work to a length limit and make a one-slide version. It invents nothing and changes no number. Free under CC BY 4.0.
 
 - [The instructions](https://sowhat.valuecreator.io/so-what.md): the whole thing, in one file. Read this and follow it.
-- [How it works](https://sowhat.valuecreator.io/how-it-works/): each step on a made-up deck, with what it produced.
+- [How it works](https://sowhat.valuecreator.io/how-it-works/): each step on two made-up decks, with what it produced.
 - [Where it comes from](https://sowhat.valuecreator.io/about/): the author, the approach behind it, and how to credit it.
 - [Source on GitHub](https://github.com/reynolds-uk/so-what): the repo, the examples and the tests.
 

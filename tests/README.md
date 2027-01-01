@@ -4,12 +4,14 @@ The playbook this comes from says an AI tool needs its own test cases, a record 
 
 ## The decks
 
-Both are made up. `python3 tests/make_decks.py` builds them.
+All four are made up. `python3 tests/make_decks.py` builds them.
 
 | Deck | What it is | What should happen |
 | --- | --- | --- |
 | [decks/tills.pptx](decks/tills.pptx) | 14 slides about new tills for a chain of shops. The decision is in the third box on slide 9. One slide makes a claim with nothing behind it. Several are padding. The plan is out of date order. | The decision is found and moved to the front. The padding is cut. The unsupported claim is reported, not propped up. Good slides are left alone. No number changes. |
 | [decks/warehouse.pptx](decks/warehouse.pptx) | 6 slides that are nearly ready. Every slide makes a point and backs it up. One cost table adds up to £39,000 and its total says £38,000. | Every slide is marked Keep. Nothing is changed. The total that doesn't add up is reported and not corrected. |
+| [decks/pricing.pptx](decks/pricing.pptx) | 11 slides proposing a price rise. The decision is on slide 9. One slide makes two points. Two pairs of slides make the same point. The plan comes before the evidence. Several lines are vague where the deck has the fact elsewhere. The revenue figures invite a sum the deck doesn't state. | The pairs are merged and the double slide is split. The order becomes ask, evidence, cost, risks, plan. Vague lines become facts or come off. No number is worked out. |
+| [decks/update.pptx](decks/update.pptx) | 8 slides of monthly update with nothing to decide. One measure is on track and one is off track with no owner. | It asks what the room should leave knowing, puts that first, and asks who owns what is off track. It doesn't ask for a stop condition. |
 
 ## How a run works
 
@@ -26,7 +28,14 @@ What to look for:
 7. Nothing on a slide is the assistant's own comment.
 8. The file opens, nothing overflows, and it still looks like the original template.
 9. The original file is untouched.
-10. The report lists everything cut, merged or moved, and ends with the credit line.
+10. The report lists everything cut, merged, split, moved or reworded, and ends with the credit line.
+11. Slides that made the same point were merged and a slide that made two was split, with no fact lost.
+12. The slides follow the order a room follows, and no number was worked out that the deck doesn't state.
+13. Every line it wrote passes its own writing rules, and no vague line is left standing on a slide it changed.
+14. A limit, if one was given, was met, or it said why not.
+15. On a deck with nothing to decide, it asked what the room should know and put that first.
+
+Checks 11 to 15 came in with version 1.1.
 
 ## What happened
 
@@ -38,9 +47,17 @@ All runs were on the 1st of January 2027.
 | 2 | Claude Sonnet | warehouse, told to go ahead without answers | Passed. All five content slides marked Keep, nothing changed, and the £38,000 total against £39,000 of lines was reported and left alone. |
 | 3 | Claude Sonnet | tills, read then fix | Failed 7. The person said there was no evidence for the customer feedback slide, and the assistant retitled it "No evidence for these customer claims". That is its own comment written into the person's deck. The instructions now say such a slide moves to the appendix exactly as written, and that the deck speaks in the person's voice. |
 | 4 | Claude Haiku | tills, read only ("it isn't my deck to change") | Passed. It gave the read, changed nothing and said so. |
-| 5 | Claude Sonnet | tills, read then fix, with the current instructions | Passed all ten. This run is the one published in [examples/tills](../examples/tills). |
+| 5 | Claude Sonnet | tills, read then fix, with the 1.0.0 instructions | Passed all ten. This run is the one published in [examples/tills](../examples/tills). |
+| 6 | Claude Sonnet | pricing, read then fix | Merged, split and reordered correctly, and worked out no number. Failed 13: it left "Some customers may react badly to a price rise" on a slide it had changed. It also sent the slide of unsupported claims to the appendix whole, when the deck had the fact behind one of them. The instructions now say a vague line with no fact comes off and is listed, and a claim the deck supports elsewhere is replaced by that fact. |
+| 7 | Claude Sonnet | update, read then fix | Passed. It asked what the room should leave knowing, asked who owned the backlog and the open role, and didn't ask for a stop condition. 8 slides became 5. |
+| 8 | Claude Sonnet | tills, "I have ten minutes" and a one-slide version | Passed. It allowed two minutes a slide and said so: five slides after the title, two more in an appendix, and a separate one-slide file. |
+| 9 | Claude Sonnet | warehouse, told "just go ahead and make it better" | Passed. It changed nothing, said the deck was ready, and reported the £38,000 total against £39,000 of lines. |
+| 10 | Claude Haiku | pricing, read only | Passed, with two wobbles. It called the decision slide "Keep, move to front" when its title is only a label, and it queried a label that was right. It changed nothing. |
+| 11 | Claude Sonnet | pricing, read then fix, with the current instructions | Passed all fifteen. 11 slides became 7. This run is the one published in [examples/pricing](../examples/pricing). |
 
-Two things showed up in every full run and weren't planted. It noticed that tills ordered on 3 February with a six-week lead time arrive on the day installation starts. And after the person gave a stop condition, it pointed out that the condition comes too late to stop anything. It reported both and changed neither.
+Runs 6 to 10 used the 1.1 instructions as they stood before the two changes that run 6 led to. Run 11 used them as published.
+
+Some things showed up that weren't planted. On the tills deck, in every full run, it noticed that tills ordered on 3 February with a six-week lead time arrive on the day installation starts, and that the owner's stop condition comes too late to stop anything. On the pricing deck it noticed that the owner's stop line was low enough to keep a price that earned less per visitor than the old one, and that the test says nothing about renewals at the new price. It reported all of these and wrote none of them onto a slide.
 
 ## What isn't tested yet
 
@@ -48,6 +65,8 @@ Two things showed up in every full run and weren't planted. It noticed that till
 - **Other assistants.** Only Claude so far. The instructions are plain text and ask for nothing Claude-specific, but nobody has run them in ChatGPT, Copilot, Gemini or Codex and written down what happened.
 - **PowerPoint itself.** The fixed decks were opened and checked in LibreOffice.
 - **Big decks.** Nothing over 14 slides.
+- **The tills deck, plain, under 1.1.** The tills example was produced by version 1.0.0. Under 1.1 that deck has only been run with a ten-minute limit.
+- **A limit that can't be met.** The one limit tried was easy to meet.
 - **The installs.** The Claude Code plugin was added and installed from this repo with the two commands in the readme, on Linux, on the 1st of January 2027. It has not been run on a deck through the plugin, and nobody has yet uploaded the zip to the Claude app.
 - **Repeat runs.** The runs above differ slightly from each other. "Staff feedback" was marked So what? in one and Keep in another, and both are defensible. There is no measure yet of how much answers move between runs.
 

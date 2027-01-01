@@ -43,7 +43,8 @@ with zipfile.ZipFile(os.path.join(ROOT, "dist", "so-what.zip")) as archive:
 
 # The instructions keep their promises in writing.
 text = build.source()
-for phrase in ["Invent nothing", "Change no number", "Cut nothing in secret", "Leave good slides alone",
+for phrase in ["Invent nothing", "Change no number", "Change nothing in secret", "Leave good slides alone",
+               "How you write", "any-deck test", "one-slide version",
                "Keep", "So what?", "Says who?", "Cut", "Still open",
                "So What? by David Reynolds, sowhat.valuecreator.io"]:
     check(f"instructions contain: {phrase}", phrase in text)
@@ -85,6 +86,10 @@ if os.path.exists(os.path.join(example, "after.pptx")):
         sys.argv = ["check_numbers.py", os.path.join(example, "before.pptx"), os.path.join(example, "after.pptx"),
                     "--allow", "10 stores", "--allow", "7 March"]
         check("example: fixed deck adds no new numbers", check_numbers.main() == 0)
+        pricing = os.path.join(ROOT, "examples", "pricing")
+        sys.argv = ["check_numbers.py", os.path.join(pricing, "before.pptx"), os.path.join(pricing, "after.pptx"),
+                    "--allow", "45%"]
+        check("pricing example: fixed deck adds no new numbers", check_numbers.main() == 0)
     except ImportError:
         print("skip  example deck check (python-pptx not installed)")
 

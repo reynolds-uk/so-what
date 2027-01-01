@@ -1,5 +1,20 @@
 # Changes
 
+## 1.1.0, 1st January 2027
+
+It now makes a deck better as well as shorter.
+
+- Vague lines are replaced by the facts they were pointing at, when the deck has them. A vague line with no fact behind it comes off and is listed.
+- Slides that make the same point are merged. A slide that makes two points is split.
+- The slides are put in the order a room follows: the ask, the evidence, the cost, the risks, the plan.
+- Decks with nothing to decide, such as a monthly update: it asks what the room should leave knowing and puts that first.
+- A length limit, in slides or minutes.
+- A one-slide version, on request.
+- Rules for how it writes, and a check of its own lines against them before it hands anything back.
+- It lists the questions a sharp person in the room would ask and the deck can't answer.
+- It no longer works out numbers the deck doesn't state.
+- Two new test decks and six more recorded runs. A second worked example, [examples/pricing](examples/pricing).
+
 ## 1.0.0, 1st January 2027
 
 First version.

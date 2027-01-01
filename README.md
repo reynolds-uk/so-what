@@ -4,7 +4,7 @@
 
 ![Before: a slide titled Store rollout update, with the decision hidden in the third of three boxes. After: the slide So What? put first, titled Approve £60,000 for 30 more stores.](docs/img/readme-hero.png)
 
-So What? is a plain set of instructions for an AI assistant. Give it a deck you drafted with AI. It reads the deck the way the people you're presenting to will, asks you for what it can't work out, and hands your deck back with the point first. By David Reynolds. The site is [sowhat.valuecreator.io](https://sowhat.valuecreator.io).
+So What? is a plain set of instructions for an AI assistant. Give it a deck you drafted with AI. It reads the deck the way the people you're presenting to will, asks you for what it can't work out, and hands back a better deck: the point first, every line specific, nothing there without a reason. By David Reynolds. The site is [sowhat.valuecreator.io](https://sowhat.valuecreator.io).
 
 It's free. There's no app and no account. Your deck goes to the assistant you already use and nowhere else.
 
@@ -24,7 +24,20 @@ To have it always there, [install it](#install-it).
 
 1. **It reads every slide and tells you what it says.** One line per slide. Every slide gets one of four answers.
 2. **It asks you for what it can't work out.** Three questions at most: what you need from the room, who answers for it and by when, and what would make you stop. It only asks the ones the deck doesn't answer.
-3. **It fixes the deck and shows you every change.** The decision goes first. Headlines state the point. Slides with no reason to be there are cut or moved to an appendix. You get your own file back, in your own template, with the original untouched.
+3. **It makes the deck better and shows you every change.** You get your own file back, in your own template, with the original untouched.
+
+What "better" means:
+
+- The decision goes first.
+- Every headline states its point, using the slide's own numbers.
+- A vague line is replaced by the fact it was pointing at, when your deck has that fact somewhere.
+- Slides that make the same point are merged. A slide that makes two is split.
+- The slides go in the order a room follows: what you're asking, the evidence, the cost, what could go wrong, who does what by when.
+- Numbers compared in sentences are set side by side in a table.
+- Your answers to its questions go in where they belong.
+- Slides with no reason to be there are cut or moved to an appendix.
+
+It makes a deck better without adding to it. Everything it puts on a slide comes from your deck or from you.
 
 ![Fourteen slides of a made-up deck, each marked with the answer it got. Six are struck through as cut.](docs/img/readme-deck.png)
 
@@ -37,19 +50,47 @@ To have it always there, [install it](#install-it).
 
 This is the So What grid. It's free to reuse with a credit. There is [a picture of it](docs/img/grid.png) you can use.
 
+### You can also ask for
+
+- **A length.** "I have ten minutes" or "get this to five slides". It cuts and merges first, then moves what the room needs least to an appendix. It won't drop the ask, the cost or the stop condition to hit a number.
+- **One slide.** The whole deck on a single slide, saved as a separate file.
+- **An update with nothing to decide.** It asks what the room should leave knowing, and puts that first.
+- **Only the read.** For a deck someone sent you. It tells you what the deck says and changes nothing.
+
+### How it writes
+
+A tool that tidies AI writing shouldn't add more of it. These rules are in the instructions, and it checks its own lines against them before it hands anything back.
+
+- It says things the way you would say them to the room, in your words for things.
+- It puts a fact in place of an adjective. If your deck has no fact to put there, the line comes off and it tells you.
+- One idea to a line, and shorter than what it replaces.
+- The any-deck test: a line that could sit unchanged in another company's deck says nothing, so it is made specific or cut.
+
+It won't write words that sell and don't say (seamless, robust, transformative, leverage), three things in a row because three sounds complete, a headline with a colon and a slogan, a question as a headline, or a slide called Key takeaways.
+
 ### What it won't do
 
 - Write a deck from nothing.
 - Invent a point, a number, a name, a date or a source.
-- Change a number, or delete a slide without showing you.
+- Work out a number your deck doesn't state, change one, or delete a slide without showing you.
+- Add charts, pictures, icons or colours, or redesign your template.
 - Touch a slide that already works.
-- Give you a score, redesign your brand or hide that you used AI.
+- Give you a score or hide that you used AI.
 
-## An example
+## Two examples
 
-[examples/tills](examples/tills) has a made-up 14-slide deck, the deck So What? handed back, and everything it said along the way. Nothing in it was edited afterwards.
+Each has a made-up deck, the deck So What? handed back, and everything it said along the way. Nothing was edited afterwards.
 
-The short version: the decision was in the third box on slide 9. It moved to slide 2. Fourteen slides became nine. No number changed. It also noticed something nobody had asked about: the condition for stopping the rollout came too late to stop anything.
+[examples/tills](examples/tills) is about finding the point. The decision was in the third box on slide 9. It moved to slide 2. Fourteen slides became nine. No number changed. It also noticed something nobody had asked about: the condition for stopping the rollout came too late to stop anything.
+
+[examples/pricing](examples/pricing) is about making what stays better. Eleven slides became seven. Two pairs of slides were merged and one slide was split. "Retention is excellent" became the renewal figures the deck already had. Five sentences of test results became one table. It also pointed out that the owner's stop line was low enough to keep a price that earned less.
+
+| Before | After |
+| --- | --- |
+| Recommendation and next steps | Raise the annual plan to £108 for new customers from 1 April |
+| Test results, and Revenue impact | At £108, conversion was 49.2% and revenue £127,440 |
+| Why customers stay, and Renewals | The renewal rate rose from 86% in 2025 to 88% in 2026 |
+| Rollout plan | Price list by 14 March, email by 21 March, launch 1 April |
 
 ## Install it
 
@@ -76,13 +117,13 @@ Then `/so-what` with a deck in the folder.
 | --- | --- |
 | [SO-WHAT.md](SO-WHAT.md) | The instructions. One file, about five minutes to read. Everything else is a copy of it or a test of it. |
 | [skills/so-what](skills/so-what) | The same instructions packaged as a skill, with a small script that checks no number changed. |
-| [examples/tills](examples/tills) | A made-up deck, before and after, with the full exchange. |
+| [examples](examples) | Two made-up decks, before and after, with the full exchange. |
 | [tests](tests) | The made-up decks it is tested on, what passed, what failed and what isn't tested yet. |
 | [docs](docs) | The website. |
 
 ## How it was tested
 
-It was run cold: an assistant that had seen nothing but the instructions and a deck. On the 1st of January 2027 it was run on two made-up decks in two Claude models. One deck has the faults it is meant to find. The other is nearly ready, with one total that doesn't add up. On that one it changed nothing and reported the total.
+It was run cold: an assistant that had seen nothing but the instructions and a deck. On the 1st of January 2027 it was run eleven times on four made-up decks, in two Claude models. Two decks have the faults it is meant to find. One is a monthly update with nothing to decide. One is nearly ready, with a total that doesn't add up. On that one it changed nothing and reported the total. Three of the eleven runs found a fault in the instructions, and each fault was fixed.
 
 It has not yet been run on enough real decks, or in assistants other than Claude. [tests/README.md](tests/README.md) has the detail, including what went wrong along the way. If it gets something wrong on your deck, [tell me](https://github.com/reynolds-uk/so-what/issues/new) and it becomes a test.
 

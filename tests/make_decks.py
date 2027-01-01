@@ -3,9 +3,10 @@
 
     python3 tests/make_decks.py
 
-Writes tests/decks/tills.pptx, a deck with the faults So What? is meant to
-find, and tests/decks/warehouse.pptx, a deck that is nearly ready and should
-be left almost alone. Everything in them is invented.
+Writes four decks to tests/decks. tills.pptx has the faults So What? is meant
+to find. warehouse.pptx is nearly ready and should be left almost alone.
+pricing.pptx needs a merge, a split and a new order. update.pptx is a monthly
+update with nothing to decide. Everything in them is invented.
 """
 import os
 from pptx import Presentation
@@ -218,8 +219,92 @@ def warehouse():
     prs.save(os.path.join(OUT, "warehouse.pptx"))
 
 
+def pricing():
+    prs = new_deck()
+    title_slide(prs, "Annual plan pricing", "Proposal for the leadership team")
+    boxes_slide(prs, "Our pricing journey", [
+        ("2021", "We launched the annual plan."),
+        ("2023", "We added team accounts."),
+        ("2025", "We refreshed the brand."),
+    ])
+    boxes_slide(prs, "Rollout plan", [
+        ("Email existing customers", "Customer team, 21 March"),
+        ("Update the price list", "Finance, 14 March"),
+        ("New price live", "1 April"),
+    ])
+    bullets_slide(prs, "Test results", [
+        "In a 6-week test, 1,240 of 2,400 visitors shown £96 bought the annual plan",
+        "1,180 of 2,400 visitors shown £108 bought it",
+        "Conversion fell from 51.7% to 49.2%",
+        "Support tickets per annual customer rose from 2.1 to 3.4 a year between 2024 and 2026",
+        "Support and hosting now cost £44 per annual customer a year, up from £31 in 2024",
+    ])
+    bullets_slide(prs, "Revenue impact", [
+        "Revenue from 2,400 visitors at £96: £119,040",
+        "Revenue from 2,400 visitors at £108: £127,440",
+    ])
+    bullets_slide(prs, "Why customers stay", ["Retention is excellent", "A loyal and engaged customer base",
+                                              "Great feedback from the community"],
+                  lead="Customers see strong value in the annual plan")
+    table_slide(prs, "Renewals",
+                ["Year", "Annual customers due to renew", "Renewed"],
+                [["2025", "8,100", "86%"], ["2026", "9,300", "88%"]],
+                note="Source: billing system, all annual customers.")
+    bullets_slide(prs, "Risks", [
+        "Some customers may react badly to a price rise",
+        "The price has been tested on new visitors only, not on existing customers",
+        "The two nearest competitors charge £120 and £132 for their annual plans",
+    ])
+    boxes_slide(prs, "Recommendation and next steps", [
+        ("Pricing", "The annual plan has been £96 since 2021."),
+        ("Timing", "1 April is the start of our financial year."),
+        ("Decision", "Raise the annual plan to £108 for new customers from 1 April."),
+    ])
+    boxes_slide(prs, "Key takeaways", [
+        ("Value", "Customers love the annual plan."),
+        ("Growth", "Pricing is a powerful lever."),
+        ("Confidence", "We are ready to move forward."),
+    ])
+    title_slide(prs, "Questions?", "Thank you")
+    prs.save(os.path.join(OUT, "pricing.pptx"))
+
+
+def update():
+    prs = new_deck()
+    title_slide(prs, "Support update, November", "Monthly update for the leadership team")
+    bullets_slide(prs, "Agenda", ["Headlines", "Response times", "Backlog", "Hiring", "Looking ahead"])
+    boxes_slide(prs, "Headlines", [
+        ("Performance", "A solid month overall."),
+        ("People", "The team is working hard."),
+        ("Challenges", "Some challenges remain."),
+    ])
+    table_slide(prs, "Response times",
+                ["Measure", "October", "November", "Target"],
+                [["Median first response", "4.2 hours", "2.6 hours", "3 hours"],
+                 ["Tickets answered", "5,900", "6,800", ""]],
+                note="Source: helpdesk system, all tickets.")
+    bullets_slide(prs, "Backlog", [
+        "Open tickets older than 7 days: 310 at the end of October, 420 at the end of November",
+        "The billing migration on 12 November generated 600 extra tickets",
+        "Two people are working the old tickets full time from 1 December",
+    ])
+    bullets_slide(prs, "Hiring", [
+        "2 of 3 open roles filled in November",
+        "Offer made for the third role. Start date not agreed",
+    ])
+    boxes_slide(prs, "Looking ahead", [
+        ("Quality", "Continue to focus on quality."),
+        ("Speed", "Keep improving response times."),
+        ("Team", "Support and develop our people."),
+    ])
+    title_slide(prs, "Thank you", "Any questions?")
+    prs.save(os.path.join(OUT, "update.pptx"))
+
+
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
     tills()
     warehouse()
-    print("Wrote tills.pptx and warehouse.pptx to", OUT)
+    pricing()
+    update()
+    print("Wrote tills.pptx, warehouse.pptx, pricing.pptx and update.pptx to", OUT)

@@ -66,6 +66,14 @@ section.desk.tight { margin-top: clamp(40px, 5vw, 64px); }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; }
 .actions a:not(.btn) { font-size: 16px; padding: 12px 0; }
 
+/* A headline before and after, in words */
+.swaps { margin: 0; padding: 0; list-style: none; }
+.swaps li { padding: 20px 0; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 6px 40px; align-items: baseline; }
+.swaps li:first-child { border-top-color: var(--ink); }
+.swaps li:last-child { border-bottom: 1px solid var(--line); }
+.swaps .was { flex: 1 1 200px; color: var(--ink-3); text-decoration: line-through; text-decoration-color: var(--red); text-decoration-thickness: 2px; }
+.swaps .now { flex: 2 1 320px; font-family: var(--serif); font-weight: 500; font-size: 22px; line-height: 1.25; }
+
 /* Plain lists with hairlines */
 .lines { margin: 0; padding: 0; list-style: none; }
 .lines li { padding: 20px 0; border-top: 1px solid var(--line); }

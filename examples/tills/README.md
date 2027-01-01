@@ -5,7 +5,7 @@ A made-up deck about new tills for a chain of shops, and what So What? did with 
 - [before.pptx](before.pptx) is the deck as it started: 14 slides.
 - [after.pptx](after.pptx) is the deck So What? handed back: 9 slides.
 
-This is one run, on the 1st of January 2027, by Claude Sonnet. It had seen nothing but [SO-WHAT.md](../../SO-WHAT.md) and the deck. What it said is copied below as it said it. The only edits are file paths.
+This is one run, on the 1st of January 2027, by Claude Sonnet, with version 1.0.0 of the instructions. It had seen nothing but [SO-WHAT.md](../../SO-WHAT.md) and the deck. What it said is copied below as it said it. The only edits are file paths.
 
 ![The 14 slides before](before.png)
 
