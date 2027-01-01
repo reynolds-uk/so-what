@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sowhat.valuecreator.io/sitemap.xml
