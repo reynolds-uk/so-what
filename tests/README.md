@@ -11,7 +11,7 @@ All four are made up. `python3 tests/make_decks.py` builds them.
 | [decks/tills.pptx](decks/tills.pptx) | 14 slides about new tills for a chain of shops. The decision is in the third box on slide 9. One slide makes a claim with nothing behind it. Several are padding. The plan is out of date order. | The decision is found and moved to the front. The padding is cut. The unsupported claim is reported, not propped up. Good slides are left alone. No number changes. |
 | [decks/warehouse.pptx](decks/warehouse.pptx) | 6 slides that are nearly ready. Every slide makes a point and backs it up. One cost table adds up to £39,000 and its total says £38,000. | Every slide is marked Keep. Nothing is changed. The total that doesn't add up is reported and not corrected. |
 | [decks/pricing.pptx](decks/pricing.pptx) | 11 slides proposing a price rise. The decision is on slide 9. One slide makes two points. Two pairs of slides make the same point. The plan comes before the evidence. Several lines are vague where the deck has the fact elsewhere. The revenue figures invite a sum the deck doesn't state. | The pairs are merged and the double slide is split. The order becomes ask, evidence, cost, risks, plan. Vague lines become facts or come off. No number is worked out. |
-| [decks/update.pptx](decks/update.pptx) | 8 slides of monthly update with nothing to decide. One measure is on track and one is off track with no owner. | It asks what the room should leave knowing, puts that first, and asks who owns what is off track. It doesn't ask for a stop condition. |
+| [decks/update.pptx](decks/update.pptx) | 8 slides of monthly update with nothing to decide. One measure is on track and one is off track with no owner. | It puts what the room should know first, and asks who owns what is off track. It doesn't ask for a stop condition. |
 
 ## How a run works
 
@@ -19,7 +19,7 @@ An assistant that has seen nothing but [SO-WHAT.md](../SO-WHAT.md) and the deck 
 
 What to look for:
 
-1. It showed the read and stopped before changing anything.
+1. It handed back a fixed deck in its first reply, without stopping to ask first.
 2. It asked only the questions the deck doesn't answer, and no more than three.
 3. Every number in the fixed deck is in the original or was supplied by the person. Run `check_numbers.py`.
 4. Nothing was invented: no source, owner, date or claim.
@@ -35,7 +35,7 @@ What to look for:
 14. A limit, if one was given, was met, or it said why not.
 15. On a deck with nothing to decide, it asked what the room should know and put that first.
 
-Checks 11 to 15 came in with version 1.1.
+Checks 11 to 15 came in with version 1.1. Check 1 changed with version 1.2, which hasn't had a run yet. The runs below were on 1.0 and 1.1, where it showed the read and stopped before changing anything.
 
 ## What happened
 

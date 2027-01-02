@@ -4,21 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How So What? works · David Reynolds</title>
-<meta name="description" content="So What? reads a deck, asks at most three questions and hands back a better deck with the point first. Here is each step on two made-up decks, with what it actually produced.">
+<meta name="description" content="So What? reads a deck, hands back a better one with the point first, then asks at most three questions. Here is each step on two made-up decks, with what it actually produced.">
 <link rel="canonical" href="https://sowhat.valuecreator.io/how-it-works/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="So What? by David Reynolds">
 <meta property="og:locale" content="en_GB">
 <meta property="og:url" content="https://sowhat.valuecreator.io/how-it-works/">
 <meta property="og:title" content="How So What? works">
-<meta property="og:description" content="It reads, it asks, and it hands back a better deck. Each step shown on two made-up decks, with what it actually produced.">
+<meta property="og:description" content="It fixes your deck first, then asks what only you know. Each step shown on two made-up decks, with what it actually produced.">
 <meta property="og:image" content="https://sowhat.valuecreator.io/img/share-how.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="How So What? works">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="How So What? works">
-<meta name="twitter:description" content="It reads, it asks, and it hands back a better deck. Each step shown on two made-up decks, with what it actually produced.">
+<meta name="twitter:description" content="It fixes your deck first, then asks what only you know. Each step shown on two made-up decks, with what it actually produced.">
 <meta name="twitter:image" content="https://sowhat.valuecreator.io/img/share-how.png">
 <meta name="author" content="David Reynolds">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -26,7 +26,7 @@
 <meta name="theme-color" content="#f8f8f4">
 <link rel="stylesheet" href="/styles.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"How So What? works","description":"So What? reads a deck, asks at most three questions and hands back a better deck with the point first. Here is each step on two made-up decks, with what it actually produced.","url":"https://sowhat.valuecreator.io/how-it-works/","inLanguage":"en-GB","author":{"@type":"Person","@id":"https://www.valuecreator.io/#david","name":"David Reynolds","url":"https://www.valuecreator.io/"},"about":{"@id":"https://sowhat.valuecreator.io/#so-what"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"David Reynolds","item":"https://www.valuecreator.io/"},{"@type":"ListItem","position":2,"name":"So What?","item":"https://sowhat.valuecreator.io/"},{"@type":"ListItem","position":3,"name":"How So What? works","item":"https://sowhat.valuecreator.io/how-it-works/"}]}]}
+{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"How So What? works","description":"So What? reads a deck, hands back a better one with the point first, then asks at most three questions. Here is each step on two made-up decks, with what it actually produced.","url":"https://sowhat.valuecreator.io/how-it-works/","inLanguage":"en-GB","author":{"@type":"Person","@id":"https://www.valuecreator.io/#david","name":"David Reynolds","url":"https://www.valuecreator.io/"},"about":{"@id":"https://sowhat.valuecreator.io/#so-what"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"David Reynolds","item":"https://www.valuecreator.io/"},{"@type":"ListItem","position":2,"name":"So What?","item":"https://sowhat.valuecreator.io/"},{"@type":"ListItem","position":3,"name":"How So What? works","item":"https://sowhat.valuecreator.io/how-it-works/"}]}]}
 </script>
 </head>
 <body>
@@ -46,7 +46,7 @@
 <section class="first">
 <div class="wrap stack">
 <h1 class="page">How it works</h1>
-<p class="lede">You give it a deck. It reads, it asks, and it hands back a better one. What you see below is what it produced on two made-up decks. <a href="https://github.com/reynolds-uk/so-what/tree/main/examples">The decks and the full exchanges are on GitHub.</a></p>
+<p class="lede">You give it a deck. It hands back a better one, then asks what only you know. What you see below is what it produced on two made-up decks, recorded with version 1.1, which asked before it changed anything. <a href="https://github.com/reynolds-uk/so-what/tree/main/examples">The decks and the full exchanges are on GitHub.</a></p>
 </div>
 </section>
 
@@ -54,8 +54,8 @@
 <div class="wrap split">
 <div class="narrow stack" style="gap: 8px">
 <span class="step">First</span>
-<h3>It reads every slide and tells you what it says</h3>
-<p class="soft">One line per slide, in plain words. It reads the title and the line under it, so a slide that already makes its point is left alone. Where a slide has facts and no point, it offers the headline it would give it.</p>
+<h3>It reads every slide and finds its point</h3>
+<p class="soft">One line per slide, in plain words. It reads the title and the line under it, so a slide that already makes its point is left alone. Where a slide has facts and no point, it writes the headline. Ask it what's wrong with a deck and it shows you this table and changes nothing.</p>
 </div>
 <div class="wide scroll" style="flex: 2 1 520px">
 <table class="read">
@@ -90,7 +90,7 @@
 <div></div><div class="axis">Something behind it</div><div class="axis right">Nothing behind it</div>
 <div class="axis side">Makes a point</div>
 <div class="cell"><span class="word">Keep</span><span>The slide does its job. It is left alone.</span></div>
-<div class="cell right"><span class="word">Says who?</span><span>A claim with nothing behind it. It asks you for the number or the source, and marks the gap if you haven't got one.</span></div>
+<div class="cell right"><span class="word">Says who?</span><span>A claim with nothing behind it. It leaves the slide as it was and tells you, so you can add the number or the source.</span></div>
 <div class="axis side">No point yet</div>
 <div class="cell"><span class="word red">So what?</span><span>The facts are there and nobody has said what they add up to. It puts that in the headline.</span></div>
 <div class="cell right"><span class="word grey">Cut</span><span>No point and nothing behind it. It suggests removing the slide and shows you what would go.</span></div>
@@ -102,23 +102,7 @@
 <div class="wrap split">
 <div class="stack" style="gap: 8px">
 <span class="step">Second</span>
-<h3>It asks you for what it can't work out</h3>
-<p class="soft">Three questions at most, and only when the deck doesn't already answer them. They are the three things a board will ask you anyway, and no model can know the answers. It won't make one up.</p>
-<p class="soft">On this deck, slide 9 already said what was needed from the room. So it asked the other two.</p>
-</div>
-<ol class="lines wide">
-<li><span class="q">What do you need from the room?</span><span class="a">A decision to go on, wait or stop. It goes on the first slide.</span><span class="you"><b>Already in the deck:</b> approve £60,000 for 30 more stores.</span></li>
-<li><span class="q">Who answers for it, and by when?</span><span class="a">A name and a date against each thing that has to happen.</span><span class="you"><b>It asked:</b> who replaces the old wiring in 2 stores, and by what date?</span></li>
-<li><span class="q">What would make you stop?</span><span class="a">The one or two things that would change your mind, written down before someone else raises them.</span><span class="you"><b>It asked:</b> what would make you stop or change the rollout?</span></li>
-</ol>
-</div>
-</section>
-
-<section>
-<div class="wrap split">
-<div class="stack" style="gap: 8px">
-<span class="step">Third</span>
-<h3>It makes the deck better and shows you every change</h3>
+<h3>It hands back a better deck and shows you every change</h3>
 <p class="soft">The decision goes first. The point goes in the headline and the proof sits under it. Slides with no reason to be there are cut or moved to an appendix. You get your own file back, in your own template, with the original untouched.</p>
 <p class="soft">Most slides only need a better headline. When the layout is what hides the point, it rebuilds the slide as a decision, a before and after comparison, or a plan with owners and dates.</p>
 </div>
@@ -135,6 +119,22 @@
 </ul>
 <span class="credit">So What? by David Reynolds, sowhat.valuecreator.io</span>
 </div>
+</div>
+</section>
+
+<section>
+<div class="wrap split">
+<div class="stack" style="gap: 8px">
+<span class="step">Third</span>
+<h3>Then it asks for what only you know</h3>
+<p class="soft">Three questions at most, and only when the deck doesn't already answer them. They are the three things a board will ask you anyway, and no model can know the answers. It won't make one up.</p>
+<p class="soft">On this deck, slide 9 already said what was needed from the room. So it asked the other two.</p>
+</div>
+<ol class="lines wide">
+<li><span class="q">What do you need from the room?</span><span class="a">A decision to go on, wait or stop. It goes on the first slide.</span><span class="you"><b>Already in the deck:</b> approve £60,000 for 30 more stores.</span></li>
+<li><span class="q">Who answers for it, and by when?</span><span class="a">A name and a date against each thing that has to happen.</span><span class="you"><b>It asked:</b> who replaces the old wiring in 2 stores, and by what date?</span></li>
+<li><span class="q">What would make you stop?</span><span class="a">The one or two things that would change your mind, written down before someone else raises them.</span><span class="you"><b>It asked:</b> what would make you stop or change the rollout?</span></li>
+</ol>
 </div>
 </section>
 
@@ -247,7 +247,7 @@
 <h2 class="small">How it was tested</h2>
 <div class="wide stack soft">
 <p>I ran it cold: an assistant that had seen nothing but the instructions and the deck. On the 1st of January 2027 it was run eleven times on four made-up decks, in two Claude models. Two decks have the faults above. One is a monthly update with nothing to decide. One is nearly ready, with a total that doesn't add up. On that one it changed nothing and reported the total. Three runs found a fault in the instructions, and each was fixed.</p>
-<p>It has not yet been run on enough real decks, or in other assistants. <a href="https://github.com/reynolds-uk/so-what/blob/main/tests/README.md">What passed, what failed and what isn't tested yet</a> is on GitHub.</p>
+<p>Version 1.2 changed the order, so that you get the deck before the questions, and it hasn't had a fresh run yet. It has not yet been run on enough real decks, or in other assistants. <a href="https://github.com/reynolds-uk/so-what/blob/main/tests/README.md">What passed, what failed and what isn't tested yet</a> is on GitHub.</p>
 </div>
 </div>
 </section>

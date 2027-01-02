@@ -4,7 +4,7 @@
 
 ![Before: a slide titled Store rollout update, with the decision hidden in the third of three boxes. After: the slide So What? put first, titled Approve £60,000 for 30 more stores.](docs/img/readme-hero.png)
 
-So What? is a plain set of instructions for an AI assistant. Give it a deck you drafted with AI. It reads the deck the way the people you're presenting to will, asks you for what it can't work out, and hands back a better deck: the point first, every line specific, nothing there without a reason. By David Reynolds. The site is [sowhat.valuecreator.io](https://sowhat.valuecreator.io).
+So What? is a plain set of instructions for an AI assistant. Give it a deck you drafted with AI. It reads the deck the way the people you're presenting to will, and hands back a better deck: the point first, every line specific, nothing there without a reason. Then it asks for what only you know. By David Reynolds. The site is [sowhat.valuecreator.io](https://sowhat.valuecreator.io).
 
 It's free. There's no app and no account. Your deck goes to the assistant you already use and nowhere else.
 
@@ -22,9 +22,9 @@ To have it always there, [install it](#install-it).
 
 ## What it does
 
-1. **It reads every slide and tells you what it says.** One line per slide. Every slide gets one of four answers.
-2. **It asks you for what it can't work out.** Three questions at most: what you need from the room, who answers for it and by when, and what would make you stop. It only asks the ones the deck doesn't answer.
-3. **It makes the deck better and shows you every change.** You get your own file back, in your own template, with the original untouched.
+1. **It reads every slide and finds its point.** Every slide gets one of four answers.
+2. **It hands back a better deck and shows you every change.** You get it in the first reply, with the original untouched.
+3. **Then it asks for what only you know.** Three questions at most, such as what you need from the room, who answers for it and by when, and what would make you stop. Answer them and it puts your answers in.
 
 What "better" means:
 
@@ -35,6 +35,7 @@ What "better" means:
 - The slides go in the order a room follows: what you're asking, the evidence, the cost, what could go wrong, who does what by when.
 - Numbers compared in sentences are set side by side in a table.
 - Your answers to its questions go in where they belong.
+- A PDF comes back as rebuilt slides that follow its look.
 - Slides with no reason to be there are cut or moved to an appendix.
 
 It makes a deck better without adding to it. Everything it puts on a slide comes from your deck or from you.
@@ -55,7 +56,7 @@ This is the So What grid. It's free to reuse with a credit. There is [a picture 
 - **A length.** "I have ten minutes" or "get this to five slides". It cuts and merges first, then moves what the room needs least to an appendix. It won't drop the ask, the cost or the stop condition to hit a number.
 - **One slide.** The whole deck on a single slide, saved as a separate file.
 - **An update with nothing to decide.** It asks what the room should leave knowing, and puts that first.
-- **Only the read.** For a deck someone sent you. It tells you what the deck says and changes nothing.
+- **Only the read.** For a deck someone sent you. It tells you what the deck says and changes nothing. Say it isn't your deck, or ask what's wrong with it.
 
 ### How it writes
 
@@ -79,7 +80,7 @@ It won't write words that sell and don't say (seamless, robust, transformative, 
 
 ## Two examples
 
-Each has a made-up deck, the deck So What? handed back, and everything it said along the way. Nothing was edited afterwards.
+Each has a made-up deck, the deck So What? handed back, and everything it said along the way. Nothing was edited afterwards. They were recorded with version 1.1, which asked its questions before it changed anything.
 
 [examples/tills](examples/tills) is about finding the point. The decision was in the third box on slide 9. It moved to slide 2. Fourteen slides became nine. No number changed. It also noticed something nobody had asked about: the condition for stopping the rollout came too late to stop anything.
 
@@ -124,6 +125,8 @@ Then `/so-what` with a deck in the folder.
 ## How it was tested
 
 It was run cold: an assistant that had seen nothing but the instructions and a deck. On the 1st of January 2027 it was run eleven times on four made-up decks, in two Claude models. Two decks have the faults it is meant to find. One is a monthly update with nothing to decide. One is nearly ready, with a total that doesn't add up. On that one it changed nothing and reported the total. Three of the eleven runs found a fault in the instructions, and each fault was fixed.
+
+Version 1.2 changed the order, so that you get the deck before the questions. The runs above were on 1.1, and 1.2 has not yet had a fresh run.
 
 It has not yet been run on enough real decks, or in assistants other than Claude. [tests/README.md](tests/README.md) has the detail, including what went wrong along the way. If it gets something wrong on your deck, [tell me](https://github.com/reynolds-uk/so-what/issues/new) and it becomes a test.
 

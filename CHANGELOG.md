@@ -1,5 +1,15 @@
 # Changes
 
+## 1.2.0, 2nd January 2027
+
+You now get your deck in the first reply.
+
+- It no longer stops after reading to ask questions. It fixes the deck, hands it back, then asks.
+- Three questions at most in total. Anything else is listed as still open.
+- The reply is shorter at the top: the deck, what to check before you present, the questions, then the list of changes.
+- A PDF comes back as rebuilt slides. It no longer asks for the original.
+- A claim with nothing behind it stays where it is until you say you can't back it.
+
 ## 1.1.0, 1st January 2027
 
 It now makes a deck better as well as shorter.

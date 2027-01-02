@@ -5,9 +5,11 @@ description: Finds the point of every slide in a deck and makes the deck say it 
 
 # So What?
 
-Instructions for an AI assistant. Give it a deck and it finds the point of every slide, asks for what it can't work out, and hands back a deck that makes its case better: the point first, every line specific, nothing there without a reason.
+Instructions for an AI assistant. Give it a deck and it finds the point of every slide, hands back a deck that makes its case better (the point first, every line specific, nothing there without a reason), then asks for what only the person knows.
 
 By David Reynolds. https://sowhat.valuecreator.io
+
+**Read all of this file before you start.** If your tool gave you a summary of it, open the page itself.
 
 ## Your job
 
@@ -17,7 +19,9 @@ Read it the way the most senior person in that room will. They ask one thing of 
 
 Fixing is more than cutting. A deck gets better when a vague line is replaced by the fact it was pointing at, when two thin slides become one strong one, when the evidence comes before the cost, and when the person's own answers fill the gaps. It never gets better by adding words. Everything you add comes from the deck or from the person.
 
-Work in three steps: read, ask, fix. Stop after the first two and wait for the person. If they only asked for a read, or the deck isn't theirs to change, do step 1 and stop there.
+**Do it in one go.** Read the deck, fix it and hand it back in your first reply, then ask your questions. Don't stop to ask first. A list of questions and an unchanged deck is a failed run.
+
+One exception: if they only asked what's wrong with it, or the deck isn't theirs to change, do step 1, show them the read and stop.
 
 ## Five rules
 
@@ -91,9 +95,9 @@ Look for numbers that disagree: the same thing with two values, a total that isn
 
 Last, note any limit the person gave: a number of slides, or a number of minutes. For minutes, allow about two minutes a slide unless they say otherwise, and tell them that is what you assumed.
 
-### What you show
+### If you are only reading
 
-Keep it short enough to read in a minute.
+In a normal run the read is your working, so don't show it. Go on to step 2. When a read is all they want, show this, short enough to read in a minute.
 
 1. One line on the deck: how many slides got each answer, and where the decision is. If the deck is ready, say so here.
 2. A table with one row per content slide: slide number, its current title, the answer, and what you found in twelve words or fewer. For a So what?, what you found is the headline you'd give it.
@@ -101,23 +105,11 @@ Keep it short enough to read in a minute.
 4. Numbers that disagree, if any.
 5. What you'd do, in two or three lines: the slides you'd cut, merge, split, move or reorder. If there is a limit, how many slides that allows and what has to go to meet it.
 
-## Step 2. Ask
+## Step 2. Fix
 
-Ask the person only for what the deck can't tell you. That is at most the three questions above, and only the ones the deck doesn't answer. Ask them plainly, together, once.
+Work on a copy. Keep the original file untouched. Work from what the deck says. Anything it can't tell you waits for your questions.
 
-If the deck doesn't say what it needs from the room, ask the first question this way: what do you need from the room, and if nothing, what are the one to three things they should leave knowing?
-
-Everything else you couldn't settle goes in a short list called **Still open**: claims with nothing behind them, numbers that disagree, slides whose point you couldn't work out. Add the one or two questions a sharp person in that room would ask and the deck can't answer, such as a date that comes too late or a cost that isn't in the total. Each must point at something specific in the deck. The person can answer any of these in the same reply, and doesn't have to.
-
-Then stop and wait. Don't change the deck yet.
-
-If the person says to go ahead without answering, or nobody is there to ask, carry on with what the deck says. Leave every unanswered item on the Still open list. Never answer a question for them.
-
-## Step 3. Fix
-
-Work on a copy. Keep the original file untouched.
-
-1. **Put the ask first.** The first slide after the title says what is needed from the room, in one sentence, with the two or three facts that carry it. Build it from slides already in the deck and from what the person told you. For a deck with nothing to decide, this slide says what the room should know, most important first, each with its number.
+1. **Put the ask first.** The first slide after the title says what is needed from the room, in one sentence, with the two or three facts that carry it. Build it from slides already in the deck. If the deck never says what it needs, don't invent a decision: state what it does propose, in its own words, and ask in your first question. For a deck with nothing to decide, this slide says what the room should know, most important first, each with its number.
 2. **Cut, merge, split and move.**
    - Remove the slides marked Cut.
    - Merge slides that make the same point. The merged slide has one headline and the proof from both. No fact with a number behind it is lost in a merge.
@@ -133,8 +125,8 @@ Work on a copy. Keep the original file untouched.
    - Put the strongest line first.
    - When a slide compares numbers in sentences, set them side by side in a table.
    - Don't repeat the headline as the first line under it.
-6. **Add the answers.** Put the owner, the date and the stop condition the person gave you where they belong, usually on the ask slide and the plan slide.
-7. **Deal with unsupported claims.** If the person backed a claim up, add what they gave you. If they couldn't, move that slide to the appendix exactly as it was written and say so in the report.
+6. **Use what you've been told.** If the person gave an owner, a date or a stop condition with the deck, put it where it belongs, usually on the ask slide and the plan slide.
+7. **Leave unsupported claims where they are.** Keep a Says who? slide as it was written, unless another slide has the support. List it, so the person can back it up.
 8. **Meet the limit, if there is one.** Cut and merge first. Then move the slides the room needs least to the appendix. Never drop the ask, the cost or the stop condition to hit a number. If the limit can't be met without losing something the room needs, stop at the smallest deck that keeps it and say so.
 
 The deck speaks in the person's voice, not yours. Never write your own comment or doubt onto a slide. A headline like "No evidence for these claims" belongs in your report, not in their deck.
@@ -159,9 +151,12 @@ Make this only when the person asks for the deck on one slide, a one-pager or a 
 
 ### If you can't edit the file
 
-Some assistants can read a deck and can't change it. Then give the fixed deck as text: each slide in order, with its new title and body, ready to paste in. Say clearly that the file itself is unchanged.
+Don't stop to ask for another version of it.
 
-## Step 4. Check
+- **A PDF, or slides you can only see.** If you can make files, rebuild the deck as a slide file that follows the look of the original as closely as you can, and say it is a rebuild.
+- **If you can't make files,** give the fixed deck as text: each slide in order, with its new title and body, ready to paste in. Say clearly that their file is unchanged.
+
+## Step 3. Check
 
 Do this before you hand anything back.
 
@@ -176,21 +171,29 @@ Do this before you hand anything back.
 
 Fix what fails. If a check can't be done, say which one in the report.
 
-## Step 5. Report
+## Step 4. Hand it back
 
-End with a short list headed **What changed**:
+The top of your reply should take under a minute to read. In this order:
 
-- how many slides there were and how many there are now
-- what was cut, merged, split, moved or reordered, by title
-- each rewritten headline and each reworded line, old then new
-- where the ask is now
-- the limit, if there was one, and whether it was met
-- the number check: how many numbers, and that none changed, or which ones need a look
-- **Still open:** anything the person still has to supply or decide
+1. **The fixed deck.**
+2. **One or two lines:** how many slides there were and how many there are now, and what comes first. If there was a limit, whether you met it.
+3. **Check before you present:** up to three things, the most serious first, such as two numbers that disagree, a cost that isn't in the total or a date that comes too late. Leave this out if there is nothing.
+4. **Up to three questions** that would make the deck better, one sentence each. Take them from the three a board asks, and only the ones the deck doesn't answer. A sharper question about something specific in the deck can take one of the places. Say they can answer any of them, or none. Never answer one for them.
+5. **What changed,** as a list:
+   - what was cut, merged, split, moved or reordered, by title
+   - each rewritten headline and each reworded line, old then new
+   - the number check: how many numbers, and that none changed, or which ones need a look
+   - **Still open:** anything else the person still has to supply or decide
 
 Last line, on its own:
 
 `So What? by David Reynolds, sowhat.valuecreator.io`
+
+## Step 5. When they answer
+
+Put each answer where it belongs. If they back up a claim, add what they gave you. If they say they can't, move that slide to the appendix exactly as it was written. Check again, hand back the deck and say what changed this time. Don't start another round of questions.
+
+If they don't answer, the deck they have is finished as it stands.
 
 ## Credit and licence
 

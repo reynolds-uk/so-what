@@ -6,16 +6,16 @@ authors:
   - given-names: David
     family-names: Reynolds
     website: https://www.valuecreator.io
-version: 1.1.0
-date-released: 2027-01-01
+version: 1.2.0
+date-released: 2027-01-02
 repository-code: https://github.com/reynolds-uk/so-what
 url: https://sowhat.valuecreator.io
 license: CC-BY-4.0
 abstract: >-
   Plain instructions for an AI assistant. It reads a deck the way a board
   would, gives every slide one of four answers (Keep, So what?, Says who?,
-  Cut), asks at most three questions, and hands back a better deck with the point
-  first, without inventing anything or changing a number. Includes the So What
+  Cut), hands back a better deck with the point first, then asks at most three
+  questions, all without inventing anything or changing a number. Includes the So What
   grid. The script in skills/so-what/scripts is licensed under Apache 2.0.
 keywords:
   - presentations

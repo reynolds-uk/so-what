@@ -1,7 +1,7 @@
 {
   "name": "so-what",
-  "description": "Reads a deck the way a board would, gives every slide one of four answers (Keep, So what?, Says who?, Cut), asks at most three questions and hands back a better deck: the point first, vague lines replaced by the facts they pointed at, slides merged, split and put in order. It invents nothing and changes no number.",
-  "version": "1.1.0",
+  "description": "Reads a deck the way a board would, gives every slide one of four answers (Keep, So what?, Says who?, Cut), hands back a better deck, then asks at most three questions: the point first, vague lines replaced by the facts they pointed at, slides merged, split and put in order. It invents nothing and changes no number.",
+  "version": "1.2.0",
   "author": { "name": "David Reynolds", "url": "https://www.valuecreator.io" },
   "homepage": "https://sowhat.valuecreator.io",
   "repository": "https://github.com/reynolds-uk/so-what",
