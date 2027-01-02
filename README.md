@@ -23,13 +23,18 @@ To have it always there, [install it](#install-it).
 ## What it does
 
 1. **It reads every slide and finds its point.** Every slide gets one of four answers. Where your assistant can show buttons, you tap to confirm who's in the room, what you want from them and whether you're presenting the deck or sending it.
-2. **It hands back a better deck and shows you every change.** You get it in the first reply, with the original untouched.
-3. **Then it plays the room.** It tells you the first thing they're likely to ask. Say "be the room" and it puts the hardest three to you, one at a time, and tells you whether each answer would satisfy them.
+2. **It tells you what it really thinks.** What your case is, where it's weakest, the sum that shows it, and the one change that would do most for it. In under 350 words.
+3. **It hands back a better deck, with notes you can speak from.** Each slide's notes have what to say, the questions it will draw and how to answer them. Your original is untouched and every change is listed in a file.
+4. **Then it plays the room.** It tells you the first thing they're likely to ask. Say "be the room" and it puts the hardest three to you, one at a time, and tells you whether each answer would satisfy them.
 
 What "better" means:
 
 - The decision goes first.
-- Crowded slides are cut to what a room can take in. The words that come off go into your speaker notes.
+- Your best idea moves to the front, wherever it was hiding.
+- The money is stated plainly when your case depends on it.
+- Objections your deck raises get answered.
+- Backup slides are named by the question they answer.
+- Crowded slides are cut to what a room can take in. The words that come off are kept in a file.
 - Typos, doubled words and text outside its box are fixed.
 - Every headline states its point, using the slide's own numbers.
 - A vague line is replaced by the fact it was pointing at, when your deck has that fact somewhere.
@@ -40,7 +45,7 @@ What "better" means:
 - A PDF comes back as rebuilt slides that follow its look.
 - Slides with no reason to be there are cut or moved to an appendix.
 
-It makes a deck better without adding to it. Everything it puts on a slide comes from your deck or from you.
+Everything on a slide comes from your deck or from you, with one exception. If your deck is missing something it needs, such as the ask, it drafts it and labels it **Suggested: keep or delete**. The label shows when you edit and not when you present.
 
 ![Fourteen slides of a made-up deck, each marked with the answer it got. Six are struck through as cut.](docs/img/readme-deck.png)
 
@@ -76,7 +81,7 @@ It won't write words that sell and don't say (seamless, robust, transformative, 
 
 - Write a deck from nothing.
 - Invent a point, a number, a name, a date or a source.
-- Work out a number your deck doesn't state, change one, or delete a slide without showing you.
+- Change a number, put a sum of its own on a slide without labelling it, or delete a slide without showing you.
 - Add charts, pictures, icons or colours, or redesign your template.
 - Touch a slide that already works.
 - Give you a score or hide that you used AI.
@@ -129,7 +134,14 @@ Then `/so-what` with a deck in the folder.
 
 It was run cold: an assistant that had seen nothing but the instructions and a deck. On the 1st of January 2027 it was run eleven times on four made-up decks, in two Claude models. Two decks have the faults it is meant to find. One is a monthly update with nothing to decide. One is nearly ready, with a total that doesn't add up. On that one it changed nothing and reported the total. Three of the eleven runs found a fault in the instructions, and each fault was fixed.
 
-Version 1.2 changed the order, so that you get the deck before the questions. Version 1.3 added confirming the room, the titles before and now, and the rehearsal. The runs above were on 1.1. Version 1.3 was then run on four real decks, which are private. It found the problems and left too many slides crowded. Version 1.4 fixed that, and two of the four were run again on it. The rehearsal hasn't been tested yet.
+On the 2nd of January it was tested against a plain assistant: the same deck, no instructions, asked to make it the best it could be. Judges who didn't know which was which compared the two. They were AI judges as well, told to be tough and to check every sum.
+
+| | Decks | Result |
+| --- | --- | --- |
+| First try | Two private decks | A draw, 2 to 2. So What? had the better thinking and the plain assistant had the more finished deck. |
+| Second try, after fixing that | One of those and a new one | So What? won all 4, one clearly and three narrowly. |
+
+Version 2.0 also fixes what the second set of judges raised. That's a small test on one person's decks, and the rehearsal hasn't been tested yet.
 
 It has not yet been run on enough real decks, or in assistants other than Claude. [tests/README.md](tests/README.md) has the detail, including what went wrong along the way. If it gets something wrong on your deck, [tell me](https://github.com/reynolds-uk/so-what/issues/new) and it becomes a test.
 

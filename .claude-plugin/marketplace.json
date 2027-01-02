@@ -7,7 +7,7 @@
       "name": "so-what",
       "source": "./",
       "description": "Reads a deck the way a board would, gives every slide one of four answers, hands back a better deck, then rehearses the three hardest questions with you with the point first.",
-      "version": "1.4.0"
+      "version": "2.0.0"
     }
   ]
 }

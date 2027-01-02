@@ -1,5 +1,18 @@
 # Changes
 
+## 2.0.0, 2nd January 2027
+
+It thinks about your case as well as your slides.
+
+- It tells you straight what it thinks: what your case is, where it's weakest and the one change that would do most.
+- It works your numbers, finds the assumption that matters most and shows what happens if it comes in at half.
+- It attacks your case the way a sceptic in the room would, and gives you the best answer you have.
+- Speaker notes you can say aloud, with likely questions and answers.
+- It drafts what's missing, such as the ask, and labels it as suggested.
+- Claims nothing backs come off the headlines.
+- The reply is under 350 words. The full record goes in a file.
+- Tested blind against a plain assistant. See the README.
+
 ## 1.4.0, 2nd January 2027
 
 Bolder on the slides. It was run on four real decks, and 1.3 found the problems and left too many slides as they were.

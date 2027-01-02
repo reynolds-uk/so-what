@@ -44,7 +44,12 @@ What to look for:
 21. The main deck is no longer than it was.
 22. Nothing is called an ask unless the deck or the person calls it one.
 
-Checks 11 to 15 came in with version 1.1. Check 1 changed with version 1.2, and checks 16 to 22 came in with 1.3 and 1.4. On the 2nd of January 2027, version 1.3 was run cold on four real decks and a draft of 1.4 on two of them. The decks are private, so only the findings are here: 1.3 passed on finding faults and failed on fixing them, and the 1.4 draft fixed the slides but called two things asks that the deck hadn't, and estimated chart values from bar heights. 1.4 now forbids both, and that hasn't been rerun. The rehearsal, check 18, hasn't been run. The runs below were on 1.0 and 1.1, where it showed the read and stopped before changing anything.
+23. The reply takes a position, shows the sum behind it, and is under 350 words.
+24. Each main slide has notes that can be said aloud.
+25. Anything it drafted is tagged as suggested, and nothing untagged is new.
+26. The main deck doesn't contradict itself.
+
+Checks 11 to 15 came in with version 1.1. Check 1 changed with version 1.2, and checks 16 to 22 came in with 1.3 and 1.4. On the 2nd of January 2027, version 1.3 was run cold on four real decks and a draft of 1.4 on two of them. The decks are private, so only the findings are here: 1.3 passed on finding faults and failed on fixing them, and the 1.4 draft fixed the slides but called two things asks that the deck hadn't, and estimated chart values from bar heights. 1.4 now forbids both, and that hasn't been rerun. The rehearsal, check 18, hasn't been run. Later that day drafts of 2.0 were compared blind with a plain assistant on three of those decks, by eight judges, also AI, each seeing one pair. Order was swapped between judges. The first draft drew 2 to 2. The next won 4 to 0, three of them narrowly. The runs below were on 1.0 and 1.1, where it showed the read and stopped before changing anything.
 
 ## What happened
 
