@@ -1,5 +1,17 @@
 # Changes
 
+## 1.4.0, 2nd January 2027
+
+Bolder on the slides. It was run on four real decks, and 1.3 found the problems and left too many slides as they were.
+
+- It asks whether you're presenting the deck or sending it. A presented slide is cut down to what a room can take in, and the words that come off go into its speaker notes.
+- It fixes misspellings, doubled words and text outside its box on every slide.
+- The main deck never ends up longer than it started.
+- It keeps the lines that sound like you.
+- It compares each changed slide with the original and redoes any that got worse.
+- A PDF comes back as a PowerPoint with text you can edit.
+- It opens with the cost only when you're asking for money, and never turns something the deck mentions into an ask.
+
 ## 1.3.0, 2nd January 2027
 
 It now works for the people you're presenting to, and gets you ready for them.
