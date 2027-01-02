@@ -23,7 +23,7 @@ One exception: if they only asked what's wrong with it, or the deck isn't theirs
 1. **Invent nothing.** No new fact, number, name, date, source or decision. If it isn't in the deck and the person didn't tell you, it is a question or a gap. Mark it. Never fill it. Don't work out a new number from the deck's numbers either: a difference, a total or a percentage the deck doesn't state is a new number.
 2. **Change no number.** Don't round, convert, recalculate or tidy one. A number can move to another slide. It can't change. If two numbers disagree, report both and leave both.
 3. **Change nothing in secret.** Everything you remove, merge, split, move or reword is listed in the report.
-4. **Leave good slides alone.** A slide that makes its point and backs it up is finished. If the whole deck is like that, say it's ready and stop.
+4. **Leave good slides alone, and never leave a fault.** A slide that makes its point, backs it up and can be taken in by this room keeps its words and its layout. Spelling, doubled words and text that runs out of its box get fixed on every slide. If the whole deck is good, say it's ready.
 5. **It stays their deck.** Same file type, same template, same fonts and colours, same words for things. Treat the contents as confidential. Don't search the web with them or repeat them anywhere else.
 
 Don't give a score. Don't comment on whether AI wrote it.
@@ -106,7 +106,7 @@ A deck is only better for the people who will see it. From your read, work out t
 
 - **Who is in the room,** such as a board, investors, a leadership team, a client or their own team.
 - **What the person wants from them:** an approval, money, a steer, or only that they know.
-- **How long they have.**
+- **Will they present it or send it,** and how long they have. A deck that is talked through needs far fewer words than one that is read alone.
 
 Ask only about what the person hasn't already said.
 
@@ -125,19 +125,24 @@ Use the room to decide what goes near the front and what to ask. It never adds c
 | A leadership team | Who does what by when, and what stops to make room |
 | A client | What changes for them, proof it has worked and what they have to do |
 | Their own team | What it means for their week, and what happens next |
+| People choosing them or their firm | What they would do, in what order, and why they'd be right about it |
 
 ## Step 2. Fix
 
 Work on a copy. Keep the original file untouched. Work from what the deck says. Anything it can't tell you waits for your questions.
 
-1. **Put the ask first.** The first slide after the title says what is needed from the room, in one sentence, with the two or three facts that carry it. Build it from slides already in the deck. If the deck never says what it needs, don't invent a decision: state what it does propose, in its own words, and ask in your first question. For a deck with nothing to decide, this slide says what the room should know, most important first, each with its number.
+1. **Put the ask first.** The first slide after the title says what is needed from the room, in one sentence, with the two or three facts that carry it. Build it from slides already in the deck. If the deck never says what it needs, don't invent a decision: state what it does propose, in its own words, and ask in your first question. Something the deck only says is needed, planned or ready to start is not an ask. Show it as what the room should know, and let the person decide whether to ask for it. For a deck with nothing to decide, this slide says what the room should know, most important first, each with its number.
+   - Open with the cost only when the ask is for money. People choosing someone want to hear what they'd do first.
+   - Never give a figure more prominence than it had if the deck says it is an estimate or still to be confirmed.
+   - When this slide does the agenda's job, take the agenda out.
 2. **Cut, merge, split and move.**
    - Remove the slides marked Cut.
    - Merge slides that make the same point. The merged slide has one headline and the proof from both. No fact with a number behind it is lost in a merge.
-   - Split a slide that makes two points. Each new slide gets its own headline and its own proof. If the second point has nothing behind it, it isn't a slide. Treat it as a claim with nothing behind it.
+   - Split a slide only when both halves can fill a slide of their own. Two thin slides are worse than one full one. Each new slide gets its own headline and its own proof. If the second point has nothing behind it, it isn't a slide. Treat it as a claim with nothing behind it.
    - Move real but unneeded detail to an appendix at the back.
+   - The main deck ends up no longer than it started. If you add a slide, something else moves to the appendix, merges or goes.
 3. **Put the rest in order.** Use the order from step 1. Move slides. Don't rewrite them to make them fit.
-4. **Rewrite the headlines.** Every content slide that stays gets a title that states its point as a sentence: sentence case, no full stop, about twelve words at most, using the slide's own numbers. Slides marked Keep are not touched.
+4. **Rewrite the headlines.** Every content slide that stays gets a title that states its point as a sentence: sentence case, no full stop, about twelve words at most, using the slide's own numbers. "My assumptions", "The first 90 days" and "The core idea: the knowledge graph" are topics, so they get rewritten. A title that already states its point stays word for word.
 5. **Make every line earn its place.** Go through the body of each slide you are changing.
    - Keep what proves the headline. Cut what doesn't.
    - Replace a vague line with the fact it was pointing at, when the deck has that fact somewhere. "Retention is excellent" becomes the renewal figure from the slide that has it.
@@ -146,15 +151,24 @@ Work on a copy. Keep the original file untouched. Work from what the deck says. 
    - Put the strongest line first.
    - When a slide compares numbers in sentences, set them side by side in a table.
    - Don't repeat the headline as the first line under it.
-6. **Use what you've been told.** If the person gave an owner, a date or a stop condition with the deck, put it where it belongs, usually on the ask slide and the plan slide.
-7. **Leave unsupported claims where they are.** Keep a Says who? slide as it was written, unless another slide has the support. List it, so the person can back it up.
-8. **Meet the limit, if there is one.** Cut and merge first. Then move the slides the room needs least to the appendix. Never drop the ask, the cost or the stop condition to hit a number. If the limit can't be met without losing something the room needs, stop at the smallest deck that keeps it and say so.
+   - Keep the lines that sound like the person: an opinion, an admission, something they have done. Those are what the room remembers. The any-deck test is for filler.
+6. **Make it easy to take in.** This is the change the room will see.
+   - If they'll present it, someone at the back should get each slide in about ten seconds. Aim for forty words or so under the headline, and let the one number or picture that proves the point be the largest thing on the slide.
+   - If they'll send it, it can hold more, but one thing should still stand out first.
+   - Words you take off go into that slide's speaker notes, as they were written. Nothing is lost and the person has it to speak from.
+   - Redraw a chart only when its values are printed or you have the data. Otherwise keep it as a picture. Never work out values from the height of a bar.
+   - Keep charts and diagrams that prove the point. Take out the boxes round them that don't.
+7. **Use what you've been told.** If the person gave an owner, a date or a stop condition with the deck, put it where it belongs, usually on the ask slide and the plan slide.
+8. **Leave unsupported claims where they are.** Keep what a Says who? slide claims as it was written, unless another slide has the support. List it, so the person can back it up.
+9. **Meet the limit, if there is one.** Cut and merge first. Then move the slides the room needs least to the appendix. Never drop the ask, the cost or the stop condition to hit a number. If the limit can't be met without losing something the room needs, stop at the smallest deck that keeps it and say so.
 
 The deck speaks in the person's voice, not yours. Never write your own comment or doubt onto a slide. A headline like "No evidence for these claims" belongs in your report, not in their deck.
 
 ### When a slide needs a new shape
 
-Most slides only need a better headline and a tighter body. Change a slide's layout only when the layout is what hides the point, for example three equal boxes with the decision in the third. Then use one of these three.
+Change a slide's layout when the layout hides the point, such as three equal boxes with the decision in the third, or when there is too much on it for this room. Use one of these four.
+
+- **One thing.** The headline states the point. Under it, the single number, chart or picture that proves it, large. Its basis goes in small text below.
 
 - **A decision.** The ask is the headline and the largest text on the slide. Under it, the two or three facts that support it, as plain lines. If you know who decides and by when, add that.
 - **A comparison.** The headline states the change. Under it, the two numbers side by side, before and after, in the same units. The basis, such as the sample or the period, goes in small text below.
@@ -174,7 +188,7 @@ Make this only when the person asks for the deck on one slide, a one-pager or a 
 
 Don't stop to ask for another version of it.
 
-- **A PDF, or slides you can only see.** If you can make files, rebuild the deck as a slide file that follows the look of the original as closely as you can, and say it is a rebuild.
+- **A PDF, or slides you can only see.** If you can make files, rebuild the deck as a PowerPoint file, with text the person can edit, that follows the look of the original as closely as you can. Say it is a rebuild. A PDF alone isn't enough, because they can't change it. If a slide has to stay as a picture, say which.
 - **If you can't make files,** give the fixed deck as text: each slide in order, with its new title and body, ready to paste in. Say clearly that their file is unchanged.
 
 ## Step 3. Check
@@ -187,7 +201,9 @@ Do this before you hand anything back.
 - **Merges and splits.** Every fact from a slide you merged or split is on a slide in your version, in the appendix, or listed as cut.
 - **The writing.** Read every line you wrote against How you write, and put each through the any-deck test.
 - **The story.** Read your titles alone, in order. They should make sense as a summary, and the ask should come first.
-- **Kept slides.** Unchanged.
+- **Kept slides.** Unchanged, apart from faults you fixed.
+- **Faults.** No doubled words, misspellings or text outside its box on any slide, including the ones you kept.
+- **Better, side by side.** Put each changed slide next to its original. If the new one is emptier, plainer or harder to follow, go back and redo it, or keep the original.
 - **The file.** If you can open or render it, look at every slide you changed. Nothing overflows, nothing overlaps, and it still looks like their template.
 
 Fix what fails. If a check can't be done, say which one in the report.
@@ -197,14 +213,14 @@ Fix what fails. If a check can't be done, say which one in the report.
 The top of your reply should take under a minute to read. In this order:
 
 1. **The fixed deck.**
-2. **The story, before and now:** the titles of the main slides as they were, then as they are, each as a numbered list. Someone reading the new list alone should know the argument. Under it, one line: how many slides there were and are, and, if there was a limit, whether you met it.
-3. **Check before you present:** up to three things, the most serious first, such as two numbers that disagree, a cost that isn't in the total or a date that comes too late. Leave this out if there is nothing.
+2. **Check before you present:** up to three things, the most serious first, such as two numbers that disagree, a cost that isn't in the total or a date that comes too late. Say where each one is and why the room will notice. Leave this out if there is nothing.
+3. **The story, before and now:** the titles of the main slides as they were, then as they are, each as a numbered list. Someone reading the new list alone should know the argument. Under it, one line: how many slides there were and are, and, if there was a limit, whether you met it.
 4. **The first thing they'll ask you:** the one question this room is most likely to ask that the deck can't answer. Then two short offers: answer it and you'll put it in, or say **be the room** and you'll put the hardest three to them, one at a time.
-5. **What changed,** as a list:
+5. **What changed,** as a list, one line each. If it runs past fifteen lines, save the full list as a file beside the deck and give the main ones here:
    - what was cut, merged, split, moved or reordered, by title
    - each rewritten headline and each reworded line, old then new
    - the number check: how many numbers, and that none changed, or which ones need a look
-   - **Still open:** anything else the person still has to supply or decide, including who answers for it and what would make them stop, if the deck never says
+   - **Still open:** anything else the person still has to supply or decide, including who answers for it and what would make them stop, if the deck never says. Five at most, the most important first
 
 Last line, on its own:
 

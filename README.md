@@ -22,13 +22,15 @@ To have it always there, [install it](#install-it).
 
 ## What it does
 
-1. **It reads every slide and finds its point.** Every slide gets one of four answers. Where your assistant can show buttons, you tap to confirm who's in the room, what you want from them and how long you have.
+1. **It reads every slide and finds its point.** Every slide gets one of four answers. Where your assistant can show buttons, you tap to confirm who's in the room, what you want from them and whether you're presenting the deck or sending it.
 2. **It hands back a better deck and shows you every change.** You get it in the first reply, with the original untouched.
 3. **Then it plays the room.** It tells you the first thing they're likely to ask. Say "be the room" and it puts the hardest three to you, one at a time, and tells you whether each answer would satisfy them.
 
 What "better" means:
 
 - The decision goes first.
+- Crowded slides are cut to what a room can take in. The words that come off go into your speaker notes.
+- Typos, doubled words and text outside its box are fixed.
 - Every headline states its point, using the slide's own numbers.
 - A vague line is replaced by the fact it was pointing at, when your deck has that fact somewhere.
 - Slides that make the same point are merged. A slide that makes two is split.
@@ -127,7 +129,7 @@ Then `/so-what` with a deck in the folder.
 
 It was run cold: an assistant that had seen nothing but the instructions and a deck. On the 1st of January 2027 it was run eleven times on four made-up decks, in two Claude models. Two decks have the faults it is meant to find. One is a monthly update with nothing to decide. One is nearly ready, with a total that doesn't add up. On that one it changed nothing and reported the total. Three of the eleven runs found a fault in the instructions, and each fault was fixed.
 
-Version 1.2 changed the order, so that you get the deck before the questions. Version 1.3 added confirming the room, the titles before and now, and the rehearsal. The runs above were on 1.1, and neither change has had a fresh run yet.
+Version 1.2 changed the order, so that you get the deck before the questions. Version 1.3 added confirming the room, the titles before and now, and the rehearsal. The runs above were on 1.1. Version 1.3 was then run on four real decks, which are private. It found the problems and left too many slides crowded. Version 1.4 fixed that, and two of the four were run again on it. The rehearsal hasn't been tested yet.
 
 It has not yet been run on enough real decks, or in assistants other than Claude. [tests/README.md](tests/README.md) has the detail, including what went wrong along the way. If it gets something wrong on your deck, [tell me](https://github.com/reynolds-uk/so-what/issues/new) and it becomes a test.
 

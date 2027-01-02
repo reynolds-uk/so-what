@@ -128,7 +128,7 @@
 <span class="step">Third</span>
 <h3>Then it plays the room</h3>
 <p class="soft">It tells you the first thing they're likely to ask. Say “be the room” and it puts the hardest three to you, one at a time, and tells you honestly whether your answer would do. It won't write the answer for you.</p>
-<p class="soft">Where your assistant can show buttons, you first tap to confirm who's in the room, what you want from them and how long you have.</p>
+<p class="soft">Where your assistant can show buttons, you first tap to confirm who's in the room, what you want from them and whether you're presenting the deck or sending it.</p>
 <p class="soft">On this deck, slide 9 already said what was needed from the room. So it asked the other two.</p>
 </div>
 <ol class="lines wide">
@@ -162,6 +162,7 @@
 <p class="soft">Cutting is the easy part. Most of the work is making what stays say more, using only what your deck already has and what you tell it.</p>
 </div>
 <ul class="lines mid wide">
+<li>Crowded slides are cut to what a room can take in, and the words that come off go into your speaker notes</li>
 <li>A vague line becomes the fact it was pointing at, when your deck has that fact</li>
 <li>Slides that make the same point are merged, and a slide that makes two is split</li>
 <li>The slides go in the order a room follows: the ask, the evidence, the cost, the risks, the plan</li>
@@ -249,7 +250,7 @@
 <h2 class="small">How it was tested</h2>
 <div class="wide stack soft">
 <p>I ran it cold: an assistant that had seen nothing but the instructions and the deck. On the 1st of January 2027 it was run eleven times on four made-up decks, in two Claude models. Two decks have the faults above. One is a monthly update with nothing to decide. One is nearly ready, with a total that doesn't add up. On that one it changed nothing and reported the total. Three runs found a fault in the instructions, and each was fixed.</p>
-<p>Versions 1.2 and 1.3 changed the order and added the rehearsal, and haven't had a fresh run yet. It has not yet been run on enough real decks, or in other assistants. <a href="https://github.com/reynolds-uk/so-what/blob/main/tests/README.md">What passed, what failed and what isn't tested yet</a> is on GitHub.</p>
+<p>Since then it has been run on four real decks, which are private. Version 1.3 found the problems and left the slides too crowded. Version 1.4 fixed that, and two of the four were run again on it. The rehearsal hasn't been tested yet. It has not yet been run on enough real decks, or in other assistants. <a href="https://github.com/reynolds-uk/so-what/blob/main/tests/README.md">What passed, what failed and what isn't tested yet</a> is on GitHub.</p>
 </div>
 </div>
 </section>
