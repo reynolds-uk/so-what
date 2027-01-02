@@ -1,4 +1,4 @@
-cff-version: 2.0.0
+cff-version: 1.2.0
 message: "If you use or adapt So What?, please credit it like this."
 title: "So What?: instructions that find the point of every slide in a deck and make the deck say it better"
 type: software
@@ -6,7 +6,7 @@ authors:
   - given-names: David
     family-names: Reynolds
     website: https://www.valuecreator.io
-version: 1.3.0
+version: 2.1.0
 date-released: 2027-01-02
 repository-code: https://github.com/reynolds-uk/so-what
 url: https://sowhat.valuecreator.io

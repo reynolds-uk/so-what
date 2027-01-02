@@ -1,5 +1,18 @@
 # Changes
 
+## 2.1.0, 2nd January 2027
+
+Six tests the deck has to pass before you get it. They come from the first run in ChatGPT, which thought well and handed back slides with no charts.
+
+- The most important numbers are shown as a chart.
+- Your best proof is on a slide, and never only in the notes.
+- The opening makes a claim.
+- The close asks for something.
+- The upside sits beside the risk.
+- The answer it suggests agrees with the slides.
+
+It also asks whether each gain is before or after the cost of getting it. The citation file is fixed: recent versions had the wrong numbers in it.
+
 ## 2.0.0, 2nd January 2027
 
 It thinks about your case as well as your slides.

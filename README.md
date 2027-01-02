@@ -143,7 +143,7 @@ On the 2nd of January it was tested against a plain assistant: the same deck, no
 
 Version 2.0 also fixes what the second set of judges raised. That's a small test on one person's decks, and the rehearsal hasn't been tested yet.
 
-It has not yet been run on enough real decks, or in assistants other than Claude. [tests/README.md](tests/README.md) has the detail, including what went wrong along the way. If it gets something wrong on your deck, [tell me](https://github.com/reynolds-uk/so-what/issues/new) and it becomes a test.
+It has been run once in ChatGPT, on version 2.0. The thinking was good and the slides had no charts. Version 2.1 adds six tests to fix that, and hasn't had a run yet. It has not been run on enough real decks. [tests/README.md](tests/README.md) has the detail, including what went wrong along the way. If it gets something wrong on your deck, [tell me](https://github.com/reynolds-uk/so-what/issues/new) and it becomes a test.
 
 ## Where it comes from
 
