@@ -11,6 +11,8 @@ This is one run, on the 1st of January 2027, by Claude Sonnet, with version 1.0.
 
 ![The 9 slides after](after.png)
 
+*Recorded with version 1.1. Since version 1.2 you get the fixed deck first and the questions after it.*
+
 ## 1. It was asked
 
 > Use the instructions in SO-WHAT.md on the deck tills.pptx.
