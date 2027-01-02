@@ -54,7 +54,8 @@ check("no em dashes in the instructions", "\u2014" not in text)
 market = json.loads(read(".claude-plugin", "marketplace.json"))
 plugin = json.loads(read(".claude-plugin", "plugin.json"))
 check("plugin and marketplace versions agree", market["plugins"][0]["version"] == plugin["version"])
-check("citation carries the same version", f"version: {plugin['version']}" in read("CITATION.cff"))
+check("citation carries the same version", f"\nversion: {plugin['version']}\n" in read("CITATION.cff"))
+check("citation file format is one GitHub reads", read("CITATION.cff").startswith("cff-version: 1.2.0\n"))
 
 # The number check: what must match and what must not.
 n = check_numbers.numbers_in

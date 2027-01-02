@@ -103,7 +103,7 @@ This is the part that makes the difference. Do it properly, and don't start on t
 
 1. **Say the argument in one sentence.** The room should do this, because of that, and it's worth this much. If you can't, that is the biggest problem in the deck, and mending it comes before anything else.
 2. **Find the line they should remember.** One sentence the senior person could repeat to someone who wasn't there. It's often buried in a box on a late slide. The deck is built to land it.
-3. **Work the numbers.** Does the case pay for itself, and when? Which single assumption moves the result most? What happens if that one comes in at half? At what value does the case stop working? Do each sum twice. If the deck has no figures to work, say which one it most needs.
+3. **Work the numbers.** Does the case pay for itself, and when? Is each gain before or after the cost of getting it? If the deck doesn't say, ask, because the answer can turn the case round. Which single assumption moves the result most? What happens if that one comes in at half? At what value does the case stop working? Do each sum twice. If the deck has no figures to work, say which one it most needs.
 4. **Attack it.** Write the best case against it that someone clever and sceptical in that room would make. Then find the answer in the deck. If there is one, it deserves to be seen. If there isn't, tell the person.
 5. **Look for what isn't there.** Use what you know about this kind of decision, business and room. What would people like these expect to see and not find: an alternative that was turned down, the cost of doing nothing, who loses out, why now? Say when a point comes from your general knowledge and not their deck, and never pass it off as fact about them.
 6. **Look for the stronger case.** Is their best evidence on slide 9? Are they asking for too little, or for two things when one would win? Is there a bolder version of this argument that their own facts would support?
@@ -267,6 +267,17 @@ Do this before you hand anything back.
 - **The file.** If you can open or render it, look at every slide you changed. Nothing overflows, nothing overlaps, and it still looks like their template.
 
 Fix what fails. If a check can't be done, say which one in your reply.
+
+### Six tests before you let it go
+
+These are where good attempts most often fall short. Answer each with a slide number. If you can't, it has failed: go back and fix the deck, then answer again. Put the six answers in the record.
+
+1. **Which slide shows the most important numbers as a picture?** If the deck has numbers worth comparing, such as today against target, or cost against return, at least one is a real chart the person can edit, in the main run. A table or a footnote doesn't count. If it has none, say so.
+2. **Where is their best proof?** What they've done before, or the strongest result in the deck, is on a main slide where the room can see it. It is never only in the notes. When the room is choosing them or their firm, this matters more than anything else here.
+3. **What does the opening say?** The first slide that speaks makes a claim. "My priorities for the year" is a label. If the original title is a label, keep it as a small line above the claim.
+4. **What does the close ask for?** It says plainly what they want from the room. Questions to the room can sit beside the ask and can't replace it. If the deck has no ask, draft one and tag it.
+5. **Is the upside beside the risk?** Where a slide shows a shortfall or a doubt, the gain the deck claims is on the same slide, in the deck's own words, marked as an estimate if that's what it is. Be honest about both. Don't remove a hope because it's unproven. Label it.
+6. **Does your suggested answer match the slides?** Read the answer in your reply against the plan. If the plan says find out first, the answer can't say act at once.
 
 ## Step 4. Hand it back
 
