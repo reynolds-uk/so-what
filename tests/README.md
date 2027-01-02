@@ -75,7 +75,7 @@ Some things showed up that weren't planted. On the tills deck, in every full run
 
 ## What isn't tested yet
 
-- **Real decks.** Only made-up ones so far. Real decks are messier: charts, pictures, speaker notes, several templates in one file.
+- **Other people's real decks.** The real ones so far all came from one person. Other people's will be messier in their own ways: charts, pictures, speaker notes, several templates in one file.
 - **Other assistants.** Only Claude so far. The instructions are plain text and ask for nothing Claude-specific, but nobody has run them in ChatGPT, Copilot, Gemini or Codex and written down what happened.
 - **PowerPoint itself.** The fixed decks were opened and checked in LibreOffice.
 - **Big decks.** Nothing over 14 slides.
