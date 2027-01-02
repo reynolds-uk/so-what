@@ -15,7 +15,7 @@ import zipfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FRONT = """---
 name: so-what
-description: Finds the point of every slide in a deck and makes the deck say it better, without inventing anything. Use when someone says "so what" about a deck, asks to run So What?, or wants a presentation, board paper or pitch checked, sharpened, shortened, put on one slide or made ready before they present it. Also use when they have received a deck and want to know what it is really saying.
+description: Finds the point of every slide in a deck and makes the deck say it better, without inventing anything. Use when someone says "so what" about a deck, asks to run So What?, or wants a presentation, board paper or pitch checked, sharpened, shortened, put on one slide or made ready before they present it, or wants to rehearse the questions they will be asked. Also use when they have received a deck and want to know what it is really saying.
 ---
 
 """

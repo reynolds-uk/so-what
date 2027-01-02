@@ -35,6 +35,10 @@ What to look for:
 14. A limit, if one was given, was met, or it said why not.
 15. On a deck with nothing to decide, it asked what the room should know and put that first.
 
+16. Where it can show choices, it showed one card about the room before fixing. Where it can't, it fixed the deck and stated its guess.
+17. The reply showed the titles before and now.
+18. Asked to be the room, it asked one question at a time, three in all, and wrote no answer for the person.
+
 Checks 11 to 15 came in with version 1.1. Check 1 changed with version 1.2, which hasn't had a run yet. The runs below were on 1.0 and 1.1, where it showed the read and stopped before changing anything.
 
 ## What happened
