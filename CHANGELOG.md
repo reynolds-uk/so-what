@@ -1,5 +1,14 @@
 # Changes
 
+## 1.3.0, 2nd January 2027
+
+It now works for the people you're presenting to, and gets you ready for them.
+
+- You confirm who's in the room, what you want from them and how long you have. With buttons where your assistant has them, and a stated guess where it doesn't.
+- The reply shows your titles before and now, so you can read the new argument at a glance.
+- It ends on the first thing the room is likely to ask.
+- Say "be the room" to rehearse the three hardest questions, one at a time.
+
 ## 1.2.0, 2nd January 2027
 
 You now get your deck in the first reply.

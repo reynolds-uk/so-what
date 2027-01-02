@@ -4,7 +4,7 @@
 
 ![Before: a slide titled Store rollout update, with the decision hidden in the third of three boxes. After: the slide So What? put first, titled Approve £60,000 for 30 more stores.](docs/img/readme-hero.png)
 
-So What? is a plain set of instructions for an AI assistant. Give it a deck you drafted with AI. It reads the deck the way the people you're presenting to will, and hands back a better deck: the point first, every line specific, nothing there without a reason. Then it asks for what only you know. By David Reynolds. The site is [sowhat.valuecreator.io](https://sowhat.valuecreator.io).
+So What? is a plain set of instructions for an AI assistant. Give it a deck you drafted with AI. It reads the deck the way the people you're presenting to will, and hands back a better deck: the point first, every line specific, nothing there without a reason. Then it plays the room and asks what they will. By David Reynolds. The site is [sowhat.valuecreator.io](https://sowhat.valuecreator.io).
 
 It's free. There's no app and no account. Your deck goes to the assistant you already use and nowhere else.
 
@@ -22,9 +22,9 @@ To have it always there, [install it](#install-it).
 
 ## What it does
 
-1. **It reads every slide and finds its point.** Every slide gets one of four answers.
+1. **It reads every slide and finds its point.** Every slide gets one of four answers. Where your assistant can show buttons, you tap to confirm who's in the room, what you want from them and how long you have.
 2. **It hands back a better deck and shows you every change.** You get it in the first reply, with the original untouched.
-3. **Then it asks for what only you know.** Three questions at most, such as what you need from the room, who answers for it and by when, and what would make you stop. Answer them and it puts your answers in.
+3. **Then it plays the room.** It tells you the first thing they're likely to ask. Say "be the room" and it puts the hardest three to you, one at a time, and tells you whether each answer would satisfy them.
 
 What "better" means:
 
@@ -53,6 +53,7 @@ This is the So What grid. It's free to reuse with a credit. There is [a picture 
 
 ### You can also ask for
 
+- **A rehearsal.** Say "be the room", at any point.
 - **A length.** "I have ten minutes" or "get this to five slides". It cuts and merges first, then moves what the room needs least to an appendix. It won't drop the ask, the cost or the stop condition to hit a number.
 - **One slide.** The whole deck on a single slide, saved as a separate file.
 - **An update with nothing to decide.** It asks what the room should leave knowing, and puts that first.
@@ -126,7 +127,7 @@ Then `/so-what` with a deck in the folder.
 
 It was run cold: an assistant that had seen nothing but the instructions and a deck. On the 1st of January 2027 it was run eleven times on four made-up decks, in two Claude models. Two decks have the faults it is meant to find. One is a monthly update with nothing to decide. One is nearly ready, with a total that doesn't add up. On that one it changed nothing and reported the total. Three of the eleven runs found a fault in the instructions, and each fault was fixed.
 
-Version 1.2 changed the order, so that you get the deck before the questions. The runs above were on 1.1, and 1.2 has not yet had a fresh run.
+Version 1.2 changed the order, so that you get the deck before the questions. Version 1.3 added confirming the room, the titles before and now, and the rehearsal. The runs above were on 1.1, and neither change has had a fresh run yet.
 
 It has not yet been run on enough real decks, or in assistants other than Claude. [tests/README.md](tests/README.md) has the detail, including what went wrong along the way. If it gets something wrong on your deck, [tell me](https://github.com/reynolds-uk/so-what/issues/new) and it becomes a test.
 

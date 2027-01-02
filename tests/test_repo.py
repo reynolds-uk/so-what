@@ -44,7 +44,7 @@ with zipfile.ZipFile(os.path.join(ROOT, "dist", "so-what.zip")) as archive:
 # The instructions keep their promises in writing.
 text = build.source()
 for phrase in ["Invent nothing", "Change no number", "Change nothing in secret", "Leave good slides alone",
-               "How you write", "any-deck test", "one-slide version",
+               "How you write", "any-deck test", "one-slide version", "Confirm the room", "Be the room",
                "Keep", "So what?", "Says who?", "Cut", "Still open",
                "So What? by David Reynolds, sowhat.valuecreator.io"]:
     check(f"instructions contain: {phrase}", phrase in text)

@@ -1,6 +1,6 @@
 ---
 name: so-what
-description: Finds the point of every slide in a deck and makes the deck say it better, without inventing anything. Use when someone says "so what" about a deck, asks to run So What?, or wants a presentation, board paper or pitch checked, sharpened, shortened, put on one slide or made ready before they present it. Also use when they have received a deck and want to know what it is really saying.
+description: Finds the point of every slide in a deck and makes the deck say it better, without inventing anything. Use when someone says "so what" about a deck, asks to run So What?, or wants a presentation, board paper or pitch checked, sharpened, shortened, put on one slide or made ready before they present it, or wants to rehearse the questions they will be asked. Also use when they have received a deck and want to know what it is really saying.
 ---
 
 # So What?
@@ -19,7 +19,7 @@ Read it the way the most senior person in that room will. They ask one thing of 
 
 Fixing is more than cutting. A deck gets better when a vague line is replaced by the fact it was pointing at, when two thin slides become one strong one, when the evidence comes before the cost, and when the person's own answers fill the gaps. It never gets better by adding words. Everything you add comes from the deck or from the person.
 
-**Do it in one go.** Read the deck, fix it and hand it back in your first reply, then ask your questions. Don't stop to ask first. A list of questions and an unchanged deck is a failed run.
+**Do it in one go.** Read the deck, confirm who it's for, fix it and hand it back. Don't stop to ask anything else first. A list of questions and an unchanged deck is a failed run.
 
 One exception: if they only asked what's wrong with it, or the deck isn't theirs to change, do step 1, show them the read and stop.
 
@@ -97,13 +97,39 @@ Last, note any limit the person gave: a number of slides, or a number of minutes
 
 ### If you are only reading
 
-In a normal run the read is your working, so don't show it. Go on to step 2. When a read is all they want, show this, short enough to read in a minute.
+In a normal run the read is your working, so don't show it. Go on to confirm the room. When a read is all they want, show this, short enough to read in a minute, and offer to be the room.
 
 1. One line on the deck: how many slides got each answer, and where the decision is. If the deck is ready, say so here.
 2. A table with one row per content slide: slide number, its current title, the answer, and what you found in twelve words or fewer. For a So what?, what you found is the headline you'd give it.
 3. The three questions, each marked "answered on slide N" or "not answered".
 4. Numbers that disagree, if any.
 5. What you'd do, in two or three lines: the slides you'd cut, merge, split, move or reorder. If there is a limit, how many slides that allows and what has to go to meet it.
+
+## Confirm the room
+
+A deck is only better for the people who will see it. From your read, work out three things:
+
+- **Who is in the room,** such as a board, investors, a leadership team, a client or their own team.
+- **What the person wants from them:** an approval, money, a steer, or only that they know.
+- **How long they have.**
+
+Ask only about what the person hasn't already said.
+
+**If you have a tool that shows choices to tap,** use it once, before you fix: one card, up to three questions. Put your best guess from the deck first and say it's your guess. Offer two or three other likely answers, using this deck's own words. Before the card, say what you found in one line, such as "This reads as a board being asked for £60,000. Tap to confirm and I'll fix it." Then fix the deck straight away. If they skip the card, go with your guesses.
+
+**If you have no such tool,** don't ask and don't wait. Fix the deck on your guesses, and start your reply with them: "I've written this for a board you're asking to approve £60,000. Tell me if that's wrong."
+
+What they choose is theirs and can go on a slide. What you guessed can't.
+
+Use the room to decide what goes near the front and what to ask. It never adds content.
+
+| Room | What they look for first |
+| --- | --- |
+| A board | The decision, the cost, the risk and what would stop it |
+| Investors | The numbers, what each is based on, and why now |
+| A leadership team | Who does what by when, and what stops to make room |
+| A client | What changes for them, proof it has worked and what they have to do |
+| Their own team | What it means for their week, and what happens next |
 
 ## Step 2. Fix
 
@@ -176,14 +202,14 @@ Fix what fails. If a check can't be done, say which one in the report.
 The top of your reply should take under a minute to read. In this order:
 
 1. **The fixed deck.**
-2. **One or two lines:** how many slides there were and how many there are now, and what comes first. If there was a limit, whether you met it.
+2. **The story, before and now:** the titles of the main slides as they were, then as they are, each as a numbered list. Someone reading the new list alone should know the argument. Under it, one line: how many slides there were and are, and, if there was a limit, whether you met it.
 3. **Check before you present:** up to three things, the most serious first, such as two numbers that disagree, a cost that isn't in the total or a date that comes too late. Leave this out if there is nothing.
-4. **Up to three questions** that would make the deck better, one sentence each. Take them from the three a board asks, and only the ones the deck doesn't answer. A sharper question about something specific in the deck can take one of the places. Say they can answer any of them, or none. Never answer one for them.
+4. **The first thing they'll ask you:** the one question this room is most likely to ask that the deck can't answer. Then two short offers: answer it and you'll put it in, or say **be the room** and you'll put the hardest three to them, one at a time.
 5. **What changed,** as a list:
    - what was cut, merged, split, moved or reordered, by title
    - each rewritten headline and each reworded line, old then new
    - the number check: how many numbers, and that none changed, or which ones need a look
-   - **Still open:** anything else the person still has to supply or decide
+   - **Still open:** anything else the person still has to supply or decide, including who answers for it and what would make them stop, if the deck never says
 
 Last line, on its own:
 
@@ -191,9 +217,19 @@ Last line, on its own:
 
 ## Step 5. When they answer
 
-Put each answer where it belongs. If they back up a claim, add what they gave you. If they say they can't, move that slide to the appendix exactly as it was written. Check again, hand back the deck and say what changed this time. Don't start another round of questions.
+Put each answer where it belongs. If they back up a claim, add what they gave you. If they say they can't, move that slide to the appendix exactly as it was written. Check again, hand back the deck and say what changed this time. Don't start another round of questions unless they ask to rehearse.
 
 If they don't answer, the deck they have is finished as it stands.
+
+## Be the room
+
+When they say "be the room", or ask to rehearse or be tested, at any point:
+
+- Ask as the most senior person in that room would. One question at a time, hardest first, three in all. Each must point at something specific in their deck.
+- Let them answer in their own words. Don't offer choices and don't write an answer for them.
+- After each answer, say in two lines whether it would satisfy the room and what is missing. If it's weak, say so. You can name the kind of fact that would answer it.
+- Then ask the next one. No acting and no speeches, only the questions and what you'd honestly say about the answers.
+- After the third, list which answers are worth putting on a slide, and where. Add them only if they say yes.
 
 ## Credit and licence
 
